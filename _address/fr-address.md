@@ -58,7 +58,7 @@ Pendant des siècles, les gens se sont unis en peuples par le sang, la langue et
 
 ## Par où commencer
 
-Ce n'est qu'un début: à partir du 22 novembre 2026, toute personne peut proposer des modifications à n'importe quel document, par courriel à team@earth-lings.org ou dans le registre ouvert sur GitHub. Pour cela, il n'est besoin ni d'adhérer, ni de faire vérifier son identité, ni de payer. Ce n'est pas nous, les auteurs des documents, qui constituons ce peuple, mais ceux qui voteront.
+Ce n'est qu'un début: à partir du 24 janvier 2027, toute personne peut proposer des modifications à n'importe quel document, par courriel à team@earth-lings.org ou dans le registre ouvert sur GitHub. Pour cela, il n'est besoin ni d'adhérer, ni de faire vérifier son identité, ni de payer. Ce n'est pas nous, les auteurs des documents, qui constituons ce peuple, mais ceux qui voteront.
 
 Si vous voyez ce que nous voyons, lisez la « Déclaration des Earthlings » et « La période constituante » et décidez si cela vous parle. Et si ce message vous a semblé important, transmettez-le à quelqu'un à qui il pourrait parler aussi.
 

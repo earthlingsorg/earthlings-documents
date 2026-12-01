@@ -58,7 +58,7 @@ Jahrhundertelang haben sich Menschen nach Abstammung, Sprache und Land zu Völke
 
 ## Womit man beginnt
 
-Das ist erst der Anfang: Ab dem 22. November 2026 kann jeder Mensch Änderungen zu jedem Dokument vorschlagen, mit einer Nachricht an team@earth-lings.org oder im offenen Register auf GitHub. Beitritt, Identitätsprüfung und Zahlungen sind dafür nicht nötig. Konstituiert wird dieses Volk nicht von uns, den Verfassern der Dokumente, sondern von denen, die abstimmen werden.
+Das ist erst der Anfang: Ab dem 24. Januar 2027 kann jeder Mensch Änderungen zu jedem Dokument vorschlagen, mit einer Nachricht an team@earth-lings.org oder im offenen Register auf GitHub. Beitritt, Identitätsprüfung und Zahlungen sind dafür nicht nötig. Konstituiert wird dieses Volk nicht von uns, den Verfassern der Dokumente, sondern von denen, die abstimmen werden.
 
 Wenn Sie dasselbe sehen wie wir, lesen Sie die „Erklärung der Earthlings“ und „Die Gründungsphase“ und entscheiden Sie, ob Ihnen das nahesteht. Und wenn Ihnen diese Ansprache wichtig erschienen ist, leiten Sie sie an jemanden weiter, dem sie ebenfalls nahestehen könnte.
 

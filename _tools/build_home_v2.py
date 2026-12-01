@@ -895,7 +895,7 @@ def langlist(lang, href_of=None):
 # написаны словами и на девяти языках по-своему, разбирать их разбором строки
 # значило бы гадать. Здесь они один раз и для всех языков; число обязано
 # совпасть с числом пунктов в мастере, иначе сборка падает.
-PERIOD_DATES = ['2026-11-22', '2027-02-20', '2027-03-13', '2027-04-03']
+PERIOD_DATES = ['2027-01-24', '2027-04-24', '2027-05-15', '2027-06-05']
 
 # Родительный падеж месяцев - так даты стоят в русском мастере 20. Нужен только
 # для сверки PERIOD_DATES с текстом: 2026-08-26 даты периода сдвинули на 45 дней
@@ -1546,7 +1546,43 @@ def reserved(theme, n):
             u'</section>' % (theme, n))
 
 
-def band(theme, title, lead, more=None, items=None, cta=None, extra=None):
+# Поисковые заголовок и описание главной ru и en и две ссылки под шкалой периода.
+#
+# 2026-11-01 их вписали в `_v2/ru/index.html` и `_v2/en/index.html` руками (коммиты
+# сайта 87b5ff82, 49d3884d) вместе с семью тематическими страницами, а в сборщик не
+# внесли. Первая же пересборка 2026-12-01 вернула прежние заголовок и описание и сняла
+# ссылки на "Как принять участие" и "Внести предложение". Теперь их источник здесь.
+#
+# Дата голосования в описании не пишется числом: она берётся из последней вехи
+# раздела "Сроки" мастера 20 этого языка, той же, что стоит на шкале. Иначе следующий
+# перенос дат снова оставил бы в описании прежний день.
+HOME_SEO = {
+    'ru': (u'Earthlings - новый народ, учреждаемый открытым голосованием',
+           u'Добровольный народ без территории, учреждаемый голосованием '
+           u'подтверждённых живых людей {vote} года. Один человек - один голос. '
+           u'Примите участие.'),
+    'en': (u'Earthlings - a new people, founded by open vote',
+           u'A voluntary people without territory, founded by a vote of confirmed '
+           u'living human beings on {vote}. One person, one vote. Read the '
+           u'Declaration and take part.'),
+}
+HOME_PERIOD_LINKS = {
+    'ru': [(u'Как принять участие', '/topics/founding/ru.html'),
+           (u'Внести предложение', '/topics/how-to-propose/ru.html')],
+    'en': [(u'How to take part', '/topics/founding/en.html'),
+           (u'Submit a proposal', '/topics/how-to-propose/en.html')],
+}
+
+
+def vote_date_text(lang):
+    u"""Дата голосования словами, как её пишет мастер 20 этого языка (последняя веха)."""
+    items = re.findall(r'^-\s+\*\*(.+?)\*\*\s+-\s+(.+)$', doc_master('20', lang), re.M)
+    assert len(items) == len(PERIOD_DATES), u'в мастере 20 (%s) вех %d' % (lang, len(items))
+    return items[-1][0].strip()
+
+
+def band(theme, title, lead, more=None, items=None, cta=None, extra=None,
+         more_after=None):
     o = ['<section class="band band--%s"><div class="band-in">' % theme]
     o.append('<h2 class="band-title">%s</h2>' % C.esc(title))
     o.append('<div class="band-lead">%s</div>'
@@ -1560,6 +1596,8 @@ def band(theme, title, lead, more=None, items=None, cta=None, extra=None):
     if more:
         o.append('<a class="band-more" href="%s">%s</a>' % (C.esc(more[1]),
                                                             C.esc(more[0])))
+    for t, h in (more_after or []):
+        o.append('<a class="band-more" href="%s">%s</a>' % (C.esc(h), C.esc(t)))
     if cta:
         o.append('<a class="band-cta" href="%s">%s</a>' % (C.esc(cta[1]),
                                                            C.esc(cta[0])))
@@ -1636,7 +1674,9 @@ def build_index(lang):
                               more=(C.x(lang, DOC_LINK[num]),
                                     doc_href(num, lang)),
                               extra=(langlist(lang) if num == '01' else
-                                     timeline(lang) if num == '20' else None)))
+                                     timeline(lang) if num == '20' else None),
+                              more_after=(HOME_PERIOD_LINKS.get(lang)
+                                          if num == '20' else None)))
 
     title = C.t(lang, 'page.title')
     # Описание главной - её собственная первая полоса, а не первый абзац
@@ -1654,6 +1694,9 @@ def build_index(lang):
     # не встречается, так что дубль не вернётся и в этом случае.
     home_lead = announced(ann, 'address') or [home_line(ann, lang)]
     desc = re.sub(r'\s+', ' ', ' '.join(home_lead)).strip()[:300]
+    if lang in HOME_SEO:
+        title, desc = HOME_SEO[lang][0], HOME_SEO[lang][1].format(
+            vote=vote_date_text(lang))
     assert desc, u'описание главной (%s) вышло пустым' % lang
     inner = '<main id="main">%s</main>' % '\n'.join(bands)
     return wrap(lang, inner, '%s/%s/' % (ORIGIN, lang), title, desc,

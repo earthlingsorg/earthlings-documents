@@ -58,7 +58,7 @@ For centuries people united into peoples by blood, language and land. We propose
 
 ## Where to begin
 
-This is only the beginning: from 22 November 2026 any person may propose changes to any document, by email to team@earth-lings.org or in the open registry on GitHub. You do not need to join, verify your identity or pay anything to do this. It is not we, the authors of the documents, who found this people, but those who will vote.
+This is only the beginning: from 24 January 2027 any person may propose changes to any document, by email to team@earth-lings.org or in the open registry on GitHub. You do not need to join, verify your identity or pay anything to do this. It is not we, the authors of the documents, who found this people, but those who will vote.
 
 If you see what we see, read "The Earthlings Declaration" and "The Founding Period" and decide whether this speaks to you. And if this address has felt important to you, pass it on to someone it may speak to as well.
 
