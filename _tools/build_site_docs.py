@@ -2595,16 +2595,59 @@ def _carry_over_from_legacy(kinds):
     src = os.path.join(SITE, 'sitemap.xml')
     if not os.path.isfile(src):
         return {}
-    raw = io.open(src, encoding='utf-8').read()
     out = dict((k, []) for k in kinds)
+    for loc, block in _sitemap_blocks(src):
+        for k in kinds:
+            if loc.startswith(ORIGIN + k):
+                out[k].append(block)
+                break
+    return out
+
+
+def _sitemap_blocks(path):
+    """[(адрес, блок <url>)] файла сайтмапа в его порядке; нет файла - []."""
+    if not os.path.isfile(path):
+        return []
+    raw = io.open(path, encoding='utf-8').read()
+    res = []
     for block in re.findall(r'<url>.*?</url>', raw, re.S):
         m = re.search(r'<loc>([^<]+)</loc>', block)
-        if not m:
-            continue
-        for k in kinds:
-            if m.group(1).startswith(ORIGIN + k):
-                out[k].append(block.strip())
-                break
+        if m:
+            res.append((m.group(1), block.strip()))
+    return res
+
+
+def _carry_over_topics(kinds):
+    """Топики из боевого сайтмапа И из уже собранного `_v2/sitemap.xml`.
+
+    Почему не только из боевого. 2026-11-01 семь новых тематических страниц
+    (по две языковые версии, 14 адресов) вписали руками только в
+    `_v2/sitemap.xml`: боевое дерево заморожено, писать в него нельзя. Сборщик
+    же брал топики только из боевого сайтмапа, и первая пересборка 2026-12-01
+    молча выбросила все 14 адресов (393 -> 379). Состав топиков, которого нет
+    в боевом файле, живёт теперь только в `_v2`, значит и брать его надо оттуда.
+
+    Порядок и блоки - из `_v2/sitemap.xml`: это живой файл, в нём дата может
+    быть свежее, а прежний вид боевого файла ничего нового не знает. Адреса,
+    которые есть только в боевом сайтмапе, добавляются следом в его порядке.
+    Так пересборка без правок топиков не переставляет в файле ни строки.
+    """
+    legacy = _carry_over_from_legacy(kinds)
+    v2 = _sitemap_blocks(os.path.join(SITE, '_v2', 'sitemap.xml'))
+    out = {}
+    for k in kinds:
+        seen = set()
+        lst = []
+        for loc, block in v2:
+            if loc.startswith(ORIGIN + k) and loc not in seen:
+                lst.append(block)
+                seen.add(loc)
+        for block in legacy.get(k, []):
+            loc = re.search(r'<loc>([^<]+)</loc>', block).group(1)
+            if loc not in seen:
+                lst.append(block)
+                seen.add(loc)
+        out[k] = lst
     return out
 
 
@@ -2957,10 +3000,11 @@ def write_sitemap_v2(titles, dry=False):
     book = _book_urls(url)
     body.extend(book)
 
-    # Топики - единственное, что по-прежнему переносится из прежнего сайтмапа.
+    # Топики - единственное, что по-прежнему переносится, а не порождается.
     # У них нет ни мастеров, ни своего сборщика: страницы написаны руками, и
-    # список их адресов существует ровно в одном месте - в прежнем сайтмапе.
-    carried_by_kind = _carry_over_from_legacy(('/topics/',))
+    # список их адресов существует только в сайтмапах - прежнем и `_v2`
+    # (новые топики с 2026-11-01 есть только во втором), см. _carry_over_topics.
+    carried_by_kind = _carry_over_topics(('/topics/',))
     for kind, urls in sorted(carried_by_kind.items()):
         assert urls, (
             u'из боевого сайтмапа не перенесено ни одного адреса %s. Либо файл '
@@ -2977,8 +3021,9 @@ def write_sitemap_v2(titles, dry=False):
            '       Руками не править: правка переживёт ровно до следующей сборки.',
            '       Книга собрана обходом каталога book/ в прежнем дереве:',
            '       она отдаётся оттуда через @shared и в _v2 не переносится.',
-           '       Топики перенесены из боевого сайтмапа как есть, вместе со',
-           '       своими датами: ни мастеров, ни сборщика у них нет.',
+           '       Топики перенесены из боевого сайтмапа и из прежнего',
+           '       _v2/sitemap.xml как есть, вместе со своими датами: ни',
+           '       мастеров, ни сборщика у них нет.',
            '       У порождаемых адресов lastmod - дата последнего коммита,',
            '       тронувшего мастер. -->',
            '']
@@ -2997,6 +3042,20 @@ def write_sitemap_v2(titles, dry=False):
     assert docs >= 150, u'документов в сайтмапе всего %d - похоже, сборка сломалась' % docs
 
     dst = os.path.join(SITE, '_v2', 'sitemap.xml')
+
+    # Заслон на класс, а не на случай: сборка не вправе молча терять адреса.
+    # 2026-12-01 пересборка выбросила 14 адресов топиков, и заметно это стало
+    # только по счёту строк в diff. Любой адрес, который был в прежнем
+    # `_v2/sitemap.xml` и пропал из нового, останавливает сборку. Если адрес
+    # снят намеренно (страница удалена), его называют в SITEMAP_DROP_OK через
+    # пробел - так снятие остаётся решением человека, а не побочным эффектом.
+    before = set(loc for loc, _ in _sitemap_blocks(dst))
+    after = set(re.findall(r'<loc>([^<]+)</loc>', text))
+    allowed = set(os.environ.get('SITEMAP_DROP_OK', '').split())
+    lost = sorted(before - after - allowed)
+    assert not lost, (u'сборка выбросила бы из сайтмапа %d адресов, которые в нём '
+                      u'были: %s. Если это намеренно - SITEMAP_DROP_OK="<адреса>"'
+                      % (len(lost), lost[:5]))
     guard.write(dst, text, dry=dry)
     return docs, len(book), len(carried), text.count('<loc>')
 
