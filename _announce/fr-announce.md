@@ -31,3 +31,7 @@ Ensuite, le texte est soumis au vote de ceux qui ont fait vérifier leur identit
 La plateforme, c'est ce dont le peuple vit au jour le jour: vérification de l'identité, passeport intransmissible, cellules, votes et tenue de l'économie interne. Elle est construite et elle fonctionne: la visite commence ici même.
 
 La plateforme ne prend aucune décision. Elle applique les règles fixées par la Charte: elle fournit l'interface, enregistre le résultat et le met en œuvre. Une personne - un passeport, une voix.
+
+## Общий дом
+
+Une analyse de l'ordre du monde actuel comme d'un vieux système d'exploitation: ce qui y est cassé, ce qui doit survivre et à quoi pourrait ressembler le suivant. C'est un modèle, et non un programme, et il est le premier à montrer ses fissures. Huit tâches y restent ouvertes au travail commun - de l'unicité d'une personne sans surveillance au contrôle d'une IA que personne ne peut comprendre.

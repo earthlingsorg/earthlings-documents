@@ -120,6 +120,8 @@ There are two paths, and they are not the same thing.
 
 **Send an objection or a proposal.** To any document of the corpus, not only to the Declaration. Entering the people, verifying your identity, and agreeing with our conclusions are not required for this. It is enough to name the document and the place in it; if you do not know what the document is called, describe it in words - we will work it out ourselves. Every proposal is published together with a reply - both accepted and rejected, with the reason for rejection given.
 
+**Not sure where to start.** The tasks we have not solved ourselves - from verifying that a person is unique without surveillance to admitting people without identity documents - are collected in Part XII of the document "The Common Home as an Operating System". A proposal on any of them is received in the same way as an amendment to a text.
+
 **Take part in adopting the text.** For this you need to confirm your identity before the day of adoption: those who vote are those confirmed to be one living human being. Confirmation is free and is not entry into the people - it gives the temporary status of a participant in the founding and the right to vote on the day of adoption.
 
 **About a wallet.** To receive the temporary document you need a crypto wallet to which it is tied - this is needed so that only a confirmed participant can cast a vote, and only once. The vote on adoption is open: each vote is visible to all, and anyone can check the count. If you have no wallet and do not know how to create one, the identity verification form includes Web3Auth, which creates a wallet automatically when you log in with email, Google, or Apple, with no seed phrase.

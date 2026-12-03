@@ -31,3 +31,7 @@ Danach wird der Text denen zur Abstimmung gestellt, die ihre Identität nachgewi
 Die Plattform ist das, womit das Volk Tag für Tag lebt: Identitätsnachweis, unübertragbarer Pass, Zellen, Abstimmungen und die Führung der internen Wirtschaft. Sie ist gebaut und in Betrieb: Der Rundgang durch sie beginnt gleich hier.
 
 Entscheidungen trifft die Plattform nicht. Sie führt die Regeln aus, die die Charta festlegt: Sie stellt die Oberfläche bereit, hält das Ergebnis fest und setzt es in Kraft. Ein Mensch - ein Pass, eine Stimme.
+
+## Общий дом
+
+Eine Zerlegung der heutigen Weltordnung als altes Betriebssystem: was darin kaputt ist, was überleben muss und wie das nächste aussehen könnte. Es ist ein Modell und kein Programm, und auf seine Risse weist es selbst als Erstes hin. Acht Aufgaben darin sind für die gemeinsame Arbeit offen - von der Einmaligkeit eines Menschen ohne Überwachung bis zur Kontrolle über eine KI, die niemand verstehen kann.

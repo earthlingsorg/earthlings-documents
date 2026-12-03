@@ -31,3 +31,7 @@ Después, el texto se somete a la votación de quienes han verificado su identid
 La plataforma es aquello con lo que el pueblo vive día a día: verificación de la identidad, pasaporte intransmisible, células, votaciones y contabilidad de la economía interna. Está construida y funciona: el recorrido por ella empieza aquí mismo.
 
 La plataforma no toma decisiones. Ejecuta las reglas fijadas por la Carta: ofrece la interfaz, registra el resultado y lo pone en práctica. Una persona: un pasaporte, un voto.
+
+## Общий дом
+
+Un análisis del orden mundial actual como un viejo sistema operativo: qué está roto en él, qué tiene que sobrevivir y cómo podría ser el siguiente. Es un modelo, no un programa, y es el primero en mostrar sus grietas. Ocho tareas quedan abiertas en él al trabajo conjunto, desde la unicidad de una persona sin vigilancia hasta el control de una IA que nadie puede comprender.

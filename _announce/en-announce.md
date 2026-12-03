@@ -31,3 +31,7 @@ Then the text is put to a vote of those who have confirmed their identity. Once 
 The platform is the daily life of the people: identity verification, a non-transferable passport, cells, votes, and the accounting of the internal economy. It is built and running: the tour opens right here.
 
 The platform makes no decisions. It carries out the rules set by the Charter: it provides the interface, records the outcome, and puts it into effect. One person, one passport, one vote.
+
+## Общий дом
+
+A look at today's world order as an old operating system: what is broken in it, what has to survive, and what the next one could look like. It is a model, not a programme, and it is the first to point out its own cracks. It leaves eight tasks open for joint work - from verifying that a person is unique without surveillance to control over an AI that no one can understand.

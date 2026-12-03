@@ -224,6 +224,7 @@ EXTRA = {
                          'fr': u'Lire la Déclaration', 'zh': u'阅读《Earthlings 宣言》',
                          'ar': u'قراءة الإعلان', 'hi': u'घोषणा पढ़ें',
                          'ka': u'დეკლარაციის წაკითხვა'},
+    'eight_open_tasks': {'ru': u'Восемь открытых задач', 'en': u'Eight open tasks', 'de': u'Acht offene Aufgaben', 'fr': u'Huit tâches ouvertes', 'es': u'Ocho tareas abiertas', 'zh': u'八项开放任务', 'ar': u'ثماني مهام مفتوحة', 'hi': u'आठ खुले कार्य', 'ka': u'რვა ღია ამოცანა'},
     'rules_and_dates': {'ru': u'Правила и сроки', 'en': u'Rules and dates',
                         'es': u'Reglas y plazos', 'de': u'Regeln und Fristen',
                         'fr': u'Règles et échéances', 'zh': u'规则与时间',
