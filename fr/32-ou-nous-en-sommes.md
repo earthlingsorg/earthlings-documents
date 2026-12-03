@@ -58,7 +58,7 @@ Liste honnête de ce qui est annoncé comme principe mais n'est pas encore fait:
 - Le programme de recherche de vulnérabilités (bug bounty) est annoncé comme principe, mais **n'est pas encore ouvert**.
 - **La gestion du registre n'est pas transférée aux structures élues.** C'est le fondateur qui dispose du registre et de la clé de service. Leur transfert sous la multisig des structures élues ou sous le contrôle de l'Assemblée est un critère de passage entre les phases de la Feuille de route.
 - **Il n'y a pas encore de multisig sur le portefeuille du trésor.** Le seuil de signatures est de une, et l'unique signataire est le portefeuille `0x5C6D6F2C4EbfA79381559446cA5E3578b916420A`, sur lequel les cotisations sont versées aujourd'hui: qui en dispose dispose aussi du trésor. Cela se vérifie à l'adresse du portefeuille du trésor. Le transfert des clés du trésor à une multisig de signataires élus selon les règles de l'article 3 de la Charte ou sous le contrôle de l'Assemblée est un critère de passage entre les phases de la Feuille de route.
-- **L'entrée sans documents n'est pas encore assurée.** La vérification repose sur un document d'identité: une personne sans documents ne peut pas entrer aujourd'hui. Cela contredit l'article 8 de la Déclaration et demeure une question ouverte: la garantie est écrite, mais n'est pas encore tenue.
+- **L'entrée sans pièce d'identité n'est pas encore assurée.** La vérification repose sur un document d'identité: une personne sans pièce d'identité ne peut pas entrer aujourd'hui. Cela contredit l'article 8 de la Déclaration et demeure une question ouverte: la garantie est écrite, mais n'est pas encore tenue.
 
 ## Le droit de reproduction
 

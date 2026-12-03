@@ -120,7 +120,7 @@ Es gibt zwei Wege, und sie sind nicht dasselbe.
 
 **Einen Einwand oder Vorschlag senden.** Zu jedem Dokument des Bestandes und nicht nur zur Erklärung. Beizutreten, die Identität prüfen zu lassen und unseren Schlüssen zuzustimmen ist dafür nicht nötig. Es genügt, das Dokument und die Stelle darin zu nennen; wenn Sie nicht wissen, wie das Dokument heißt, beschreiben Sie es mit Worten - wir finden es selbst heraus. Jeder Vorschlag wird zusammen mit der Antwort veröffentlicht - der angenommene wie der abgelehnte, unter Angabe des Ablehnungsgrundes.
 
-**Wenn Sie nicht wissen, wo Sie anfangen sollen.** Die Aufgaben, die wir selbst nicht gelöst haben - von der Prüfung der Einmaligkeit eines Menschen ohne Überwachung bis zum Zugang für Menschen ohne Papiere -, sind in Teil XII des Dokuments „Das gemeinsame Haus als Betriebssystem“ gesammelt. Ein Vorschlag zu jeder von ihnen wird ebenso entgegengenommen wie ein Änderungsvorschlag zu einem Text.
+**Wenn Sie nicht wissen, wo Sie anfangen sollen.** Die Aufgaben, die wir selbst nicht gelöst haben - von der Prüfung der Einmaligkeit eines Menschen ohne Überwachung bis dazu, dass ein fehlendes Login niemandem die grundlegende Würde nimmt -, sind in Teil XII des Dokuments „Das gemeinsame Haus als Betriebssystem“ gesammelt. Ein Vorschlag zu jeder von ihnen wird ebenso entgegengenommen wie ein Änderungsvorschlag zu einem Text.
 
 **An der Annahme des Textes teilnehmen.** Dafür ist die Identität vor dem Tag der Annahme prüfen zu lassen: Es stimmen diejenigen ab, für die nachgewiesen ist, dass sie ein lebender Mensch sind. Die Prüfung erfolgt kostenlos und ist kein Beitritt in das Volk - sie verleiht einen vorläufigen Status als Teilnehmer der Konstituierung und das Stimmrecht am Tag der Annahme.
 
@@ -217,7 +217,7 @@ Vorschläge zur Ergänzung des unabänderlichen Kerns werden gleichrangig mit de
 
 ## 5. Die Identitätsprüfung während der Phase
 
-Auf die Identitätsprüfung während der Gründungsphase werden vorläufig die Regeln des Artikels 8 der Erklärung in dieser Fassung angewandt. Die Prüfung stützt sich auf ein Ausweispapier: Wer keine Papiere hat, kann sie heute nicht durchlaufen. Das widerspricht Artikel 8 der Erklärung und bleibt eine offene Frage: Die Garantie ist niedergeschrieben, aber noch nicht erfüllt.
+Auf die Identitätsprüfung während der Gründungsphase werden vorläufig die Regeln des Artikels 8 der Erklärung in dieser Fassung angewandt. Die Prüfung stützt sich auf ein Ausweispapier: Wer kein Ausweispapier hat, kann sie heute nicht durchlaufen. Das widerspricht Artikel 8 der Erklärung und bleibt eine offene Frage: Die Garantie ist niedergeschrieben, aber noch nicht erfüllt.
 
 Die Unterzeichnung der Erklärung und der Beitritt in das Volk sind für die Dauer der Gründungsphase ausgesetzt: Zu unterzeichnen ist vorerst nichts, und ein durch einen angenommenen Text bestimmtes Volk gibt es noch nicht.
 

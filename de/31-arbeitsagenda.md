@@ -237,13 +237,13 @@ Der Schlüsselzug besteht darin, das zu entkleben, was das Wort „Identität“
 >
 > **Der Zwang.** Die Kryptographie ist gegen körperliche Gewalt machtlos: Man wird einen Menschen unter vorgehaltener Waffe zum Einloggen zwingen. Es gibt Teilmaßnahmen, grundsätzlich ist es nicht gelöst.
 >
-> **Die Ausgeschlossenen.** Es gibt immer Menschen, die das System nicht prüft: ohne Papiere, Staatenlose, Grenzfälle. Und hier liegt das tiefste sittliche Risiko: *Je wichtiger das Login, desto verheerender der Ausschluss aus ihm.* Eine Personalität, die Rechte an ein Tor bindet, erzeugt eine Klasse digitaler Nichtmenschen.
+> **Die Ausgeschlossenen.** Es gibt immer Menschen, die das System nicht prüft: ohne Ausweispapier, Staatenlose, Grenzfälle. Und hier liegt das tiefste sittliche Risiko: *Je wichtiger das Login, desto verheerender der Ausschluss aus ihm.* Eine Personalität, die Rechte an ein Tor bindet, erzeugt eine Klasse digitaler Nichtmenschen.
 >
 > **Daraus der Grundsatz:** Die Einmaligkeit muss *hinzufügend und nicht torhütend* sein - sie soll Zusätzliches öffnen, doch die grundlegende Würde darf niemals ein Login verlangen. Sobald „ein Mensch zu sein“ eine erfolgreiche Authentifizierung verlangt, ist eine Hölle mit tadelloser Bedienoberfläche gebaut.
 
 > Wo Earthlings heute selbst steht
 >
-> Auch unser eigener Zugang ist ein Kompromiss innerhalb dieses Trilemmas, und nicht der beste der beschriebenen. Wir haben uns für die Einmaligkeit entschieden: Die Prüfung stützt sich auf ein Ausweispapier und einen Gesichtsabgleich; biometrische Daten werden nicht gespeichert, wohl aber unumkehrbare Hashes der Dokumentdaten, damit niemand zwei Earthling-Pässe erhalten kann. Es gibt nur einen Aussteller; derselbe Betreiber bestätigt das Stimmrecht; die Stimmen sind mit der Adresse einer Geldbörse verknüpft; wer keine Papiere hat, kommt nicht hinein. Heute ist also der Staat, der das Dokument ausgestellt hat, unsere Wurzel des Vertrauens, und die Lotterie der Staatsangehörigkeit erben wir zum Teil. Einzelheiten stehen im Dokument „Wo wir jetzt stehen“. Die Spuren 1 und 2 aus Teil XII sind in erster Linie Aufgaben für uns selbst.
+> Auch unser eigener Zugang ist ein Kompromiss innerhalb dieses Trilemmas, und nicht der beste der beschriebenen. Wir haben uns für die Einmaligkeit entschieden: Die Prüfung stützt sich auf ein Ausweispapier und einen Gesichtsabgleich; biometrische Daten werden nicht gespeichert, wohl aber unumkehrbare Hashes der Dokumentdaten, damit niemand zwei Earthling-Pässe erhalten kann. Es gibt nur einen Aussteller; derselbe Betreiber bestätigt das Stimmrecht; die Stimmen sind mit der Adresse einer Geldbörse verknüpft; wer kein Ausweispapier hat, kommt nicht hinein. Heute ist also der Staat, der das Dokument ausgestellt hat, unsere Wurzel des Vertrauens, und die Lotterie der Staatsangehörigkeit erben wir zum Teil. Einzelheiten stehen im Dokument „Wo wir jetzt stehen“. Die Spuren 1 und 2 aus Teil XII sind in erster Linie Aufgaben für uns selbst.
 
 # Teil VI · Modul 2. Der Scheduler als Wirtschaft: was im Floor steht und wer den Kern bezahlt
 

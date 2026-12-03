@@ -12,7 +12,7 @@
 
 **Zustimmung** - die Unterzeichnung der Erklärung der Earthlings.
 
-**Identitätsprüfung** - die Prüfung, dass Sie ein lebender Mensch sind und dass Sie einer sind. Die Prüfung stützt sich auf ein Ausweispapier: Wer keine Papiere hat, kann heute nicht eintreten. Das widerspricht Artikel 8 der Erklärung und bleibt eine offene Frage: Die Garantie ist niedergeschrieben, aber noch nicht erfüllt.
+**Identitätsprüfung** - die Prüfung, dass Sie ein lebender Mensch sind und dass Sie einer sind. Die Prüfung stützt sich auf ein Ausweispapier: Wer kein Ausweispapier hat, kann heute nicht eintreten. Das widerspricht Artikel 8 der Erklärung und bleibt eine offene Frage: Die Garantie ist niedergeschrieben, aber noch nicht erfüllt.
 
 Weitere Voraussetzungen gibt es nicht. Nationale Herkunft, Rasse, Religion, Geschlecht, gesellschaftliche Stellung, Staatsangehörigkeit und Wohnort wirken sich auf die Möglichkeit des Beitritts nicht aus.
 

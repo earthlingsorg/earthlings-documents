@@ -120,7 +120,7 @@ Il y a deux voies, et ce ne sont pas les mêmes.
 
 **Envoyer une objection ou une proposition.** Sur n'importe quel document du corpus, et non seulement sur la Déclaration. Il n'est pas nécessaire d'adhérer, de faire vérifier son identité ni d'être d'accord avec nos conclusions. Il suffit de nommer le document et l'endroit visé; si vous ne savez pas comment s'appelle le document, décrivez-le avec vos mots, nous nous y retrouverons. Chaque proposition est publiée avec la réponse, qu'elle soit retenue ou rejetée, avec l'indication du motif du rejet.
 
-**Si vous ne savez pas par où commencer.** Les tâches que nous n'avons pas résolues nous-mêmes - de la vérification de l'unicité d'une personne sans surveillance à l'entrée des personnes sans documents - sont réunies dans la Partie XII du document « La maison commune comme système d'exploitation ». Une proposition sur l'une d'elles est reçue de la même manière qu'une modification d'un texte.
+**Si vous ne savez pas par où commencer.** Les tâches que nous n'avons pas résolues nous-mêmes - de la vérification de l'unicité d'une personne sans surveillance à la garantie que l'absence de login n'enlève jamais à personne sa dignité de base - sont réunies dans la Partie XII du document « La maison commune comme système d'exploitation ». Une proposition sur l'une d'elles est reçue de la même manière qu'une modification d'un texte.
 
 **Participer à l'adoption du texte.** Pour cela, il faut faire vérifier son identité avant le jour de l'adoption: votent ceux pour lesquels il est vérifié qu'il s'agit d'une seule personne vivante. La vérification est gratuite et ne vaut pas adhésion au peuple: elle confère un statut temporaire de participant à la constitution et le droit de vote le jour de l'adoption.
 
@@ -217,7 +217,7 @@ Les propositions tendant à compléter le noyau intangible sont examinées au m�
 
 ## 5. La vérification d'identité pendant la période
 
-À la vérification d'identité pendant la période constituante s'appliquent temporairement les règles de l'article 8 de la Déclaration dans sa présente version. La vérification repose sur un document d'identité: une personne sans documents ne peut pas la passer aujourd'hui. Cela contredit l'article 8 de la Déclaration et demeure une question ouverte: la garantie est écrite, mais n'est pas encore tenue.
+À la vérification d'identité pendant la période constituante s'appliquent temporairement les règles de l'article 8 de la Déclaration dans sa présente version. La vérification repose sur un document d'identité: une personne sans pièce d'identité ne peut pas la passer aujourd'hui. Cela contredit l'article 8 de la Déclaration et demeure une question ouverte: la garantie est écrite, mais n'est pas encore tenue.
 
 La signature de la Déclaration et l'adhésion au peuple sont suspendues pour la durée de la période constituante: il n'y a encore rien à signer, et le peuple défini par un texte adopté n'existe pas encore.
 

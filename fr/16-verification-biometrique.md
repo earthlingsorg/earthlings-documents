@@ -75,7 +75,7 @@ La liste complète et les fondements juridiques figurent dans la Politique de co
 
 - **un pseudonyme** - à votre choix, utilisé dans le passeport et pour la connexion à la plateforme;
 - **une adresse électronique** - pour le contact;
-- **le contrôle du document et du visage** - avec le prénom et le nom en caractères latins tels qu'ils figurent dans le document; en outre, le pays de résidence est indiqué et l'âge de 18 ans révolus est confirmé. La vérification repose sur un document d'identité: une personne sans documents ne peut pas entrer aujourd'hui. Cela contredit l'article 8 de la Déclaration et demeure une question ouverte: la garantie est écrite, mais n'est pas encore tenue.
+- **le contrôle du document et du visage** - avec le prénom et le nom en caractères latins tels qu'ils figurent dans le document; en outre, le pays de résidence est indiqué et l'âge de 18 ans révolus est confirmé. La vérification repose sur un document d'identité: une personne sans pièce d'identité ne peut pas entrer aujourd'hui. Cela contredit l'article 8 de la Déclaration et demeure une question ouverte: la garantie est écrite, mais n'est pas encore tenue.
 
 **Les nom et prénom réels ne sont pas conservés.** Les données du document ne sont utilisées qu'au moment de la vérification, pour comparer le visage au document et confirmer l'unicité; une fois celle-ci achevée, il n'en subsiste que le type et le pays de délivrance du document et des hachages irréversibles. Votre pseudonyme demeure le nom sous lequel les autres participants vous voient.
 

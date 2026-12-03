@@ -12,7 +12,7 @@
 
 **Consentement** - signature de la Déclaration des Earthlings.
 
-**Vérification d'identité** - contrôle que vous êtes une personne vivante et que vous êtes unique. La vérification repose sur un document d'identité: une personne sans documents ne peut pas entrer aujourd'hui. Cela contredit l'article 8 de la Déclaration et demeure une question ouverte: la garantie est écrite, mais n'est pas encore tenue.
+**Vérification d'identité** - contrôle que vous êtes une personne vivante et que vous êtes unique. La vérification repose sur un document d'identité: une personne sans pièce d'identité ne peut pas entrer aujourd'hui. Cela contredit l'article 8 de la Déclaration et demeure une question ouverte: la garantie est écrite, mais n'est pas encore tenue.
 
 Il n'existe pas d'autres conditions. L'appartenance nationale, la race, la religion, le sexe, la condition sociale, la nationalité et le lieu de résidence n'ont aucun effet sur la possibilité d'adhérer.
 

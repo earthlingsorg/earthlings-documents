@@ -58,7 +58,7 @@ Eine ehrliche Aufzählung dessen, was als Grundsatz erklärt, aber noch nicht ge
 - Ein Programm zur Suche nach Schwachstellen (bug bounty) ist als Grundsatz angekündigt, aber **noch nicht eröffnet**.
 - **Die Verwaltung des Registers ist nicht an gewählte Strukturen übergeben.** Über das Register und den Dienstschlüssel verfügt der Gründer. Die Übergabe an die Multisig gewählter Strukturen oder unter die Kontrolle der Vollversammlung ist ein Maßstab für den Übergang zwischen den Abschnitten des Fahrplans.
 - **Eine Multisig auf der Geldbörse der Kasse gibt es noch nicht.** Die Schwelle der Unterschriften beträgt eine, und einziger Unterzeichner ist die Geldbörse `0x5C6D6F2C4EbfA79381559446cA5E3578b916420A`, auf die heute die Beiträge eingezahlt werden: Wer über sie verfügt, verfügt auch über die Kasse. Das lässt sich an der Adresse der Geldbörse der Kasse überprüfen. Die Übergabe der Schlüssel der Kasse an die Multisig gewählter Unterzeichner nach den Regeln des Artikels 3 der Charta oder unter die Kontrolle der Vollversammlung ist ein Maßstab für den Übergang zwischen den Abschnitten des Fahrplans.
-- **Der Eintritt ohne Papiere ist noch nicht gewährleistet.** Die Prüfung stützt sich auf ein Ausweispapier: Wer keine Papiere hat, kann heute nicht eintreten. Das widerspricht Artikel 8 der Erklärung und bleibt eine offene Frage: Die Garantie ist niedergeschrieben, aber noch nicht erfüllt.
+- **Der Eintritt ohne Ausweispapier ist noch nicht gewährleistet.** Die Prüfung stützt sich auf ein Ausweispapier: Wer kein Ausweispapier hat, kann heute nicht eintreten. Das widerspricht Artikel 8 der Erklärung und bleibt eine offene Frage: Die Garantie ist niedergeschrieben, aber noch nicht erfüllt.
 
 ## Das Recht auf Nachbildung
 

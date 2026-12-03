@@ -237,13 +237,13 @@ Le geste clé est de décoller ce que le mot « identité » a aggloméré en un
 >
 > **La contrainte.** La cryptographie est impuissante contre la force physique: on forcera une personne à se connecter sous la menace. Il existe des mesures partielles, rien de fondamentalement résolu.
 >
-> **Les exclus.** Il y a toujours des gens que le système ne vérifie pas: sans documents, apatrides, cas limites. Et là se trouve le risque éthique le plus profond: *plus le login est important, plus l'exclusion est catastrophique*. Une personnalité qui conditionne des droits engendre une classe de non-personnes numériques.
+> **Les exclus.** Il y a toujours des gens que le système ne vérifie pas: sans pièce d'identité, apatrides, cas limites. Et là se trouve le risque éthique le plus profond: *plus le login est important, plus l'exclusion est catastrophique*. Une personnalité qui conditionne des droits engendre une classe de non-personnes numériques.
 >
 > **D'où ce principe:** l'unicité doit être *additive et non conditionnante* - elle doit ouvrir un supplément, mais la dignité de base ne doit jamais exiger un login. Dès que « être un être humain » exige une authentification réussie, on a bâti un enfer à l'expérience utilisateur impeccable.
 
 > Où se situe aujourd'hui Earthlings lui-même
 >
-> Notre propre mode d'admission est, lui aussi, un compromis à l'intérieur de ce trilemme, et pas le meilleur de ceux qui sont décrits. Nous avons choisi l'unicité: la vérification s'appuie sur un document d'identité et sur une comparaison du visage; la biométrie n'est pas conservée, mais des hachages irréversibles des données du document le sont, afin que personne ne puisse obtenir deux passeports earthling. Il n'y a qu'un seul émetteur; le même opérateur confirme le droit de vote; les votes sont liés à l'adresse du portefeuille; une personne sans documents ne peut pas entrer. Aujourd'hui, notre racine de confiance est donc l'État qui a délivré le document, et nous héritons en partie de la loterie de la nationalité. Le détail figure dans le document « Où nous en sommes ». Les pistes 1 et 2 de la Partie XII sont d'abord des tâches pour nous-mêmes.
+> Notre propre mode d'admission est, lui aussi, un compromis à l'intérieur de ce trilemme, et pas le meilleur de ceux qui sont décrits. Nous avons choisi l'unicité: la vérification s'appuie sur un document d'identité et sur une comparaison du visage; la biométrie n'est pas conservée, mais des hachages irréversibles des données du document le sont, afin que personne ne puisse obtenir deux passeports earthling. Il n'y a qu'un seul émetteur; le même opérateur confirme le droit de vote; les votes sont liés à l'adresse du portefeuille; une personne sans pièce d'identité ne peut pas entrer. Aujourd'hui, notre racine de confiance est donc l'État qui a délivré le document, et nous héritons en partie de la loterie de la nationalité. Le détail figure dans le document « Où nous en sommes ». Les pistes 1 et 2 de la Partie XII sont d'abord des tâches pour nous-mêmes.
 
 # Partie VI · Module 2. L'ordonnanceur-économie: ce qu'il y a dans le plancher et qui paie le kernel
 

@@ -75,7 +75,7 @@ Die vollständige Aufzählung und die Rechtsgrundlagen stehen in der Datenschutz
 
 - **ein Pseudonym** - nach Ihrer Wahl, wird im Pass und für die Anmeldung auf der Plattform verwendet;
 - **eine E-Mail-Adresse** - für die Verbindung;
-- **die Prüfung des Papiers und des Gesichts** - zusammen mit Vor- und Nachnamen in lateinischer Schrift wie im Dokument; außerdem werden das Wohnsitzland angegeben und das Alter ab 18 bestätigt. Die Prüfung stützt sich auf ein Ausweispapier: Wer keine Papiere hat, kann heute nicht eintreten. Das widerspricht Artikel 8 der Erklärung und bleibt eine offene Frage: Die Garantie ist niedergeschrieben, aber noch nicht erfüllt.
+- **die Prüfung des Papiers und des Gesichts** - zusammen mit Vor- und Nachnamen in lateinischer Schrift wie im Dokument; außerdem werden das Wohnsitzland angegeben und das Alter ab 18 bestätigt. Die Prüfung stützt sich auf ein Ausweispapier: Wer kein Ausweispapier hat, kann heute nicht eintreten. Das widerspricht Artikel 8 der Erklärung und bleibt eine offene Frage: Die Garantie ist niedergeschrieben, aber noch nicht erfüllt.
 
 **Der wirkliche Vor- und Nachname wird nicht gespeichert.** Die Angaben des Papiers werden nur im Augenblick der Prüfung verwendet, zum Abgleich des Gesichts mit dem Papier und zum Nachweis der Einmaligkeit; nach ihrem Abschluss bleiben von ihnen nur die Art und das Ausstellungsland des Dokuments und nicht umkehrbare Hashes. Ihr Pseudonym bleibt der Name, unter dem andere Teilnehmer Sie sehen.
 

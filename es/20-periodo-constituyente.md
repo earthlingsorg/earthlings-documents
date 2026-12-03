@@ -120,7 +120,7 @@ Hay dos vías, y no son lo mismo.
 
 **Enviar una objeción o una propuesta.** A cualquier documento del corpus, y no solo a la Declaración. Para ello no hace falta adherirse, ni verificar la identidad, ni estar de acuerdo con nuestras conclusiones. Basta con nombrar el documento y el lugar dentro de él; si no sabe cómo se llama el documento, descríbalo con palabras: ya lo averiguaremos nosotros. Cada propuesta se publica junto con su respuesta, tanto las aceptadas como las rechazadas, con indicación del motivo del rechazo.
 
-**Si no sabe por dónde empezar.** Las tareas que no hemos resuelto nosotros mismos, desde la verificación de la unicidad de una persona sin vigilancia hasta la entrada de personas sin documentos, están reunidas en la Parte XII del documento «La casa común como sistema operativo». Una propuesta sobre cualquiera de ellas se recibe igual que una enmienda a un texto.
+**Si no sabe por dónde empezar.** Las tareas que no hemos resuelto nosotros mismos, desde la verificación de la unicidad de una persona sin vigilancia hasta que la falta de un login no le quite a nadie su dignidad básica, están reunidas en la Parte XII del documento «La casa común como sistema operativo». Una propuesta sobre cualquiera de ellas se recibe igual que una enmienda a un texto.
 
 **Participar en la adopción del texto.** Para ello hay que verificar la identidad antes del día de la adopción: votan aquellos de quienes se ha verificado que son una sola persona viva. La verificación es gratuita y no constituye adhesión al pueblo: confiere la condición temporal de participante en la constitución y el derecho de voto el día de la adopción.
 
