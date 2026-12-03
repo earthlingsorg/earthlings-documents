@@ -26,6 +26,7 @@ u"""Одна команда приёмки: прогоняет все прове
 потерян десяток дней.
 """
 import io
+import json
 import os
 import re
 import subprocess
@@ -178,6 +179,20 @@ def check_audit(fast):
 LAYOUT_EXCEPT = {'02': ['ar', 'de', 'es', 'fr', 'hi', 'ka', 'zh']}
 
 
+def lagging_pairs():
+    u"""Пары (документ, язык), помеченные на сайте как отстающие от мастера.
+
+    Источник один - `lagging_translations.json`, по которому сборщик ставит
+    на странице плашку «перевод отстаёт». 2026-12-03 документ 31 правился на
+    пяти языках, а zh, ar, hi, ka получили плашку - и эта проверка падала на
+    законном, объявленном отставании, потому что знала только LAYOUT_EXCEPT.
+    Второй ручной перечень рядом с реестром разошёлся бы с ним; поэтому
+    отставание читается из реестра, и снятое там снимается и здесь."""
+    p = os.path.join(TOOLS, 'lagging_translations.json')
+    data = json.load(io.open(p, encoding='utf-8'))
+    return set((r['doc'], lang) for r in data['lagging'] for lang in r['langs'])
+
+
 def check_layout():
     u"""Одинаковое число строк у девяти языков в каждом документе.
 
@@ -194,6 +209,7 @@ def check_layout():
         return Row(u'разметка совпадает у девяти языков', False,
                    u'русских мастеров не найдено')
     bad, waived = [], []
+    lag = lagging_pairs()
     for lang in LANGS:
         if lang == 'ru':
             continue
@@ -204,7 +220,7 @@ def check_layout():
             n = len(io.open(p, encoding='utf-8').read().split('\n'))
             if n == ru[num]:
                 continue
-            if lang in LAYOUT_EXCEPT.get(num, []):
+            if lang in LAYOUT_EXCEPT.get(num, []) or (num, lang) in lag:
                 waived.append(u'%s%s' % (lang, num))
                 continue
             bad.append(u'%s%s %d/%d' % (lang, num, ru[num], n))

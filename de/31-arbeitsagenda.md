@@ -1,6 +1,6 @@
-# Die Arbeitsagenda
+# Das gemeinsame Haus als Betriebssystem
 
-**Eines der möglichen Modelle der Zukunft. Kein Bauplan, der einzuführen wäre, - ein Muster dafür, wie sich der Aufbau des gemeinsamen Hauses überhaupt zerlegen und erproben lässt.**
+**Eine Arbeitsagenda: das Modell, seine Risse und acht offene Aufgaben. Kein Bauplan, der einzuführen wäre, - ein Muster dafür, wie sich der Aufbau des gemeinsamen Hauses überhaupt zerlegen und erproben lässt.**
 
 > Arbeitsagenda · für Fachleute
 >

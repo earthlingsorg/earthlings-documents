@@ -689,7 +689,7 @@ OVERRIDES = {
                        'этот пробел не делает народ неправомерным.',
     },
     '31': {
-        'description': 'Рабочая повестка: разбор нынешнего мироустройства как старой '
+        'description': 'Общий дом как операционная система. Рабочая повестка: разбор нынешнего мироустройства как старой '
                        'операционной системы - перечень сбоев, микроядро вместо '
                        'монолита, право выхода и субсидиарность. Модель как пример, '
                        'а не чертёж для внедрения.',
@@ -778,7 +778,7 @@ OVERRIDES_EN = {
            'constitution - and why that gap does not make the emergence of a people '
            'unlawful.'},
     '31': {'description':
-           'The working agenda of the Earthlings people: a specialist examination of one '
+           'The Common Home as an Operating System. The working agenda of the Earthlings people: a specialist examination of one '
            'possible model of a future world order through the metaphor of an operating '
            'system. A complement to states, not a replacement.'},
     '32': {'description':
@@ -871,7 +871,7 @@ OVERRIDES_DE = {
            'ausgearbeitet hat - und warum diese Lücke die Entstehung eines Volkes nicht '
            'rechtswidrig macht.'},
     '31': {'description':
-           'Die Arbeitsagenda des Volkes der Earthlings: eine fachliche Zerlegung eines '
+           'Das gemeinsame Haus als Betriebssystem. Die Arbeitsagenda des Volkes der Earthlings: eine fachliche Zerlegung eines '
            'möglichen Modells künftiger Weltordnung durch die Metapher eines '
            'Betriebssystems. Eine Ergänzung der Staaten und kein Ersatz.'},
     '32': {'description':
@@ -961,7 +961,7 @@ OVERRIDES_FR = {
            'leur constitution volontaire - et pourquoi cette lacune ne rend pas illicite la '
            'naissance d\'un peuple.'},
     '31': {'description':
-           'L\'agenda de travail du peuple des Earthlings: une analyse spécialisée d\'un '
+           'La maison commune comme système d\'exploitation. L\'agenda de travail du peuple des Earthlings: une analyse spécialisée d\'un '
            'modèle possible de l\'ordre mondial à venir, par la métaphore d\'un système '
            'd\'exploitation. Un complément aux États et non leur remplacement.'},
     '32': {'description':
@@ -1050,7 +1050,7 @@ OVERRIDES_ES = {
            'constitución voluntaria, y por qué esa laguna no hace ilícito el nacimiento de '
            'un pueblo.'},
     '31': {'description':
-           'La agenda de trabajo del pueblo Earthlings: un análisis especializado de un '
+           'La casa común como sistema operativo. La agenda de trabajo del pueblo Earthlings: un análisis especializado de un '
            'modelo posible del orden mundial venidero, mediante la metáfora de un sistema '
            'operativo. Un complemento a los Estados y no su sustitución.'},
     '32': {'description':
@@ -1142,7 +1142,7 @@ OVERRIDES_KA = {
            'მათი ნებაყოფლობითი დაფუძნება, და რატომ არ ხდის ეს ხარვეზი ხალხის '
            'წარმოშობას მართლსაწინააღმდეგოდ.'},
     '31': {'description':
-           'Earthlings-ის ხალხის სამუშაო დღის წესრიგი: მომავალი მსოფლიო წესრიგის '
+           'საერთო სახლი, როგორც ოპერაციული სისტემა. Earthlings-ის ხალხის სამუშაო დღის წესრიგი: მომავალი მსოფლიო წესრიგის '
            'ერთ-ერთი შესაძლო მოდელის ვიწროსპეციალური გარჩევა ოპერაციული სისტემის '
            'მეტაფორით. სახელმწიფოების დამატება და არა მათი ჩანაცვლება.'},
     '32': {'description':
@@ -1216,7 +1216,7 @@ OVERRIDES_ZH = {
            '法律主体如何产生：从实践到规范的路径，以及为什么人类这一层级'
            '至今没有形式。',
            'og_description': '法律主体如何产生，以及人类这一层级为什么没有形式。'},
-    '31': {'description': _OFFICIAL_ZH % 'Earthlings 工作议程'},
+    '31': {'description': _OFFICIAL_ZH % '作为操作系统的共同家园'},
     '32': {'description':
            '我们现在在哪里：已经做成的、尚未做成的，以及现在还只能靠我们的话'
            '而不是靠技术的东西。',
@@ -1307,7 +1307,7 @@ OVERRIDES_AR = {
            'الجماعيين ولم يعالج تقريبا نشوءهم الطوعي - ولماذا لا يجعل هذا الفراغ نشوء '
            'الشعب غير مشروع.'},
     '31': {'description':
-           'جدول أعمال شعب Earthlings: تحليل تخصصي لنموذج ممكن من نماذج النظام العالمي '
+           'البيت المشترك بوصفه نظام تشغيل. جدول أعمال شعب Earthlings: تحليل تخصصي لنموذج ممكن من نماذج النظام العالمي '
            'المقبل، باستعارة نظام التشغيل. تكملة للدول لا إلغاء لها.'},
     '32': {'description':
            'أين نحن الآن: أي شفرة وأي بيانات ينشرها شعب Earthlings، وما هو مغلق، ولأي '
@@ -1413,7 +1413,7 @@ OVERRIDES_HI = {
            'के अस्तित्व का सिद्धांत क्यों विकसित किया, पर उनके स्वैच्छिक उद्भव '
            'का लगभग नहीं - और यह रिक्ति जन के उद्भव को अवैध क्यों नहीं बनाती।'},
     '31': {'description':
-           'Earthlings जन की कार्य-सूची: आने वाली विश्व-व्यवस्था के एक संभव '
+           'प्रचालन तंत्र के रूप में साझा घर। Earthlings जन की कार्य-सूची: आने वाली विश्व-व्यवस्था के एक संभव '
            'प्रतिरूप का विशेषज्ञ विश्लेषण, प्रचालन तंत्र के रूपक के सहारे। '
            'राज्यों का पूरक, उनका विलोप नहीं।'},
     '32': {'description':

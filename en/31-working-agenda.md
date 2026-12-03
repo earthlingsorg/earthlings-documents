@@ -1,6 +1,6 @@
-# Working Agenda
+# The Common Home as an Operating System
 
-**One possible model of the future. Not a blueprint to be rolled out - an example of how the workings of our common home can be taken apart and tested in the first place.**
+**A working agenda: the model, its cracks and eight open tasks. Not a blueprint to be rolled out - an example of how the workings of our common home can be taken apart and tested in the first place.**
 
 > Working agenda · for specialists
 >

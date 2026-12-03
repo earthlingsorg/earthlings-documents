@@ -1,6 +1,6 @@
-# Agenda de travail
+# La maison commune comme système d'exploitation
 
-**L'un des modèles possibles de l'avenir. Non pas un plan à mettre en œuvre, mais un exemple de la manière dont on peut démonter et éprouver l'agencement de la maison commune.**
+**Un agenda de travail: le modèle, ses fissures et huit tâches ouvertes. Non pas un plan à mettre en œuvre, mais un exemple de la manière dont on peut démonter et éprouver l'agencement de la maison commune.**
 
 > Agenda de travail · pour les spécialistes
 >

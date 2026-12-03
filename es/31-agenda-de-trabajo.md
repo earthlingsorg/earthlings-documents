@@ -1,6 +1,6 @@
-# Agenda de trabajo
+# La casa común como sistema operativo
 
-**Uno de los modelos posibles del futuro. No un plano que haya que implantar, sino una muestra de cómo se puede desmontar y poner a prueba la arquitectura de la casa común.**
+**Una agenda de trabajo: el modelo, sus grietas y ocho tareas abiertas. No un plano que haya que implantar, sino una muestra de cómo se puede desmontar y poner a prueba la arquitectura de la casa común.**
 
 > Agenda de trabajo · para especialistas
 >
