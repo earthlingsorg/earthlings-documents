@@ -2,7 +2,7 @@
 
 **Uno de los modelos posibles del futuro. No un plano que haya que implantar, sino una muestra de cómo se puede desmontar y poner a prueba la arquitectura de la casa común.**
 
-> Agenda de trabajo · para un círculo reducido
+> Agenda de trabajo · para especialistas
 >
 > Análisis muy especializado · con todas sus juntas y sus grietas
 
@@ -58,7 +58,7 @@ El poder reescribe las reglas que deberían limitarlo a él mismo. La captura re
 
 Derechos por lotería de nacimiento
 
-Los permisos no los determina un principio, sino la máquina en la que la persona ha «arrancado». Moralmente es indistinguible de un régimen estamental: al estamento se le llama «nacionalidad».
+Los permisos no los determina un principio, sino la máquina en la que la persona ha «arrancado», una circunstancia que no eligió. En la literatura se habla de la «lotería de nacimiento» (Ayelet Shachar, *The Birthright Lottery*, 2009).
 
 Un actualizador pésimo
 
@@ -106,6 +106,10 @@ Es el argumento más fuerte a favor de algo parecido a un Estado, y el que menos
 
 # Parte III. La arquitectura de «Terra 1.0»
 
+> Un modelo, no las reglas de Earthlings
+>
+> Todo lo que a continuación se describe como la arquitectura de «Terra 1.0» es una propiedad del modelo, no una regla de Earthlings. En el propio Earthlings no hay territorio, ni tributación, ni poder coercitivo, ni estructuras de las que no se pueda salir: la salida es libre en cualquier momento y sin necesidad de dar explicaciones, y la pertenencia no afecta a la nacionalidad (Declaración; Base jurídica, apartado «Adicionalidad, no sustitución»).
+
 III.1
 
 ## Microkernel en lugar de monolito
@@ -127,7 +131,7 @@ El corazón de todo el modelo y el punto donde se rompen la mayoría de los sist
 
 En un sistema operativo el soberano es el **user**. Los procesos existen para servir al usuario; cuando un proceso estorba al usuario o se cuelga, se termina: una operación ordinaria, no una tragedia. El fallo más profundo de casi todas las arquitecturas de una sociedad está en que *invierten* esa relación: la persona se convierte en un proceso al servicio del Sistema - la economía, la nación, el Estado, el partido, el «gran fin» -. A la persona se la planifica según las tareas del sistema, y no al revés.
 
-> **Primer principio:** la persona es user; las instituciones son procesos. No al revés. Una institución que ha dejado de servir a las personas debe terminarse, como un proceso colgado. Un pueblo, un Estado, una empresa, un partido, un movimiento son demonios en segundo plano: si sirven, corren; si dañan, se terminan. Ningún proceso puede declararse el fin por el cual existe el usuario.
+> **Primer principio:** la persona es user; las instituciones son procesos. No al revés. Una institución que ha dejado de servir a las personas debe modificarse o suprimirse conforme a las reglas que las personas han fijado para ello. Esto vale para cualquier institución, incluido el propio pueblo Earthlings. Ningún proceso puede declararse el fin por el cual existe el usuario.
 
 III.3
 
@@ -236,6 +240,10 @@ El movimiento clave es despegar lo que la palabra «identidad» ha pegado en un 
 > **Los excluidos.** Siempre hay personas a las que el sistema no verifica: sin documentos, apátridas, casos límite. Y ahí está el riesgo ético más hondo: *cuanto más importante es el login, más catastrófica es la exclusión de él*. Una personalidad que actúa de puerta para los derechos engendra una clase de no personas digitales.
 >
 > **De ahí el principio:** la unicidad debe ser *aditiva y no una puerta*, debe abrir lo adicional, pero la dignidad básica nunca debe exigir un login. En cuanto «ser persona» exige una autenticación exitosa, se ha construido un infierno con una experiencia de usuario impecable.
+
+> Dónde está hoy el propio Earthlings
+>
+> Nuestro propio proceso de admisión es también un compromiso dentro de este trilema, y no el mejor de los descritos. Elegimos la unicidad: la verificación se apoya en un documento de identidad y en el cotejo del rostro; los datos biométricos no se conservan, pero sí hashes irreversibles de los datos del documento, para que nadie pueda obtener dos pasaportes earthling. Hay un solo emisor; el mismo operador confirma el derecho de voto; los votos están vinculados a la dirección del monedero; una persona sin documentos no puede entrar. Por tanto, hoy nuestra raíz de confianza es el Estado que expidió el documento, y en parte heredamos la lotería de la nacionalidad. Los detalles están en el documento «Dónde estamos ahora». Las líneas 1 y 2 de la Parte XII son ante todo tareas para nosotros mismos.
 
 # Parte VI · Módulo 2. El planificador-economía: qué hay en el suelo y quién paga el kernel
 
@@ -385,7 +393,7 @@ Nada de esto es nuevo por entero. Casi cada elemento lo ha probado ya alguien en
 | Georgismo (renta de lo común) | Prefiguración exacta de «lo común se paga, el trabajo no». | Políticamente pierde ante los propietarios de la renta; el problema es la captura del mecanismo de implantación. |
 | DAO, gobernanza Web3 | Permisos de capability vivos, fusible de bifurcación, caja algorítmica. | Plutocracia (el voto se compra con tokens), ataques Sybil, ruptura entre «código = ley» y la justicia viva. |
 | Estados red | Intento de desligar la pertenencia del territorio e introducir la salida como base. | Juntan a ricos semejantes con ricos semejantes; son débiles en el cuidado de los no rentables. |
-| Pueblos no territoriales | Un pueblo sin territorio no es una fantasía: bajo la teoría declarativa, la existencia es un hecho de autoconstitución y no un don del reconocimiento. | Lo que está abierto no es la existencia del sujeto, sino el reconocimiento externo: se acumula aparte y despacio; para los grupos dentro de Estados pasa por esos Estados. |
+| Pueblos no territoriales | Un pueblo sin territorio no es una fantasía: la existencia de una comunidad es una cuestión de hecho y no un don del reconocimiento; la licitud de su surgimiento se funda en la libertad de asociación. | Lo que está abierto no es la existencia del sujeto, sino el reconocimiento externo: se acumula aparte y despacio; para los grupos dentro de Estados pasa por esos Estados. |
 
 > Dicen algo directo: un elemento aislado es realizable, pero se rompe a escala, en la captura o en el cuidado de los débiles. La cuestión abierta del modelo es si aguantará la *configuración* allí donde caían los *detalles*. No hay respuesta de antemano; solo se obtiene probando.
 

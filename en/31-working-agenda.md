@@ -2,13 +2,13 @@
 
 **One possible model of the future. Not a blueprint to be rolled out - an example of how the workings of our common home can be taken apart and tested in the first place.**
 
-> Working agenda · for a narrow circle
+> Working agenda · for specialists
 >
 > A specialist examination · with every joint and crack left visible
 
 > What this document is
 >
-> This is a *working agenda*: an examination of the tasks the people is working on and is opening up for research, design, and testing. The document is dense and highly specialist - of a kind with the Legal Basis; it is reading for a thoughtful specialist. Its value lies in showing the kind of work itself, assembled all the way through.
+> This is a *working agenda*: an examination of the tasks the Earthlings people is working on and is opening up for research, design, and testing. The document is dense and highly specialist - of a kind with the Legal Basis; it is reading for a thoughtful specialist. Its value lies in showing the kind of work itself, assembled all the way through.
 >
 > It deliberately leaves both the strong places and the weak ones in view. The weak ones are not a defect but the content: a map of what still needs thinking about. Any part of it can be contested, rewritten, forked.
 >
@@ -58,7 +58,7 @@ Power rewrites the rules that are supposed to limit it. Regulatory and constitut
 
 Rights by the lottery of birth
 
-Permissions are set not by a principle but by the machine a person happened to boot on. Morally this is indistinguishable from an estate system - the estate is called "citizenship".
+Permissions are set not by a principle but by the machine a person happened to boot on - a circumstance they never chose. The literature calls this the "birthright lottery" (Ayelet Shachar, *The Birthright Lottery*, 2009).
 
 A terrible updater
 
@@ -106,6 +106,10 @@ This is the strongest argument for something state-like, and the one least often
 
 # Part III. The architecture of "Terra 1.0"
 
+> A model, not the rules of Earthlings
+>
+> Everything described below as the design of "Terra 1.0" is a property of the model, not a rule of Earthlings. Earthlings itself has no territory, levies no taxes, holds no coercive power and has no structure that cannot be left: anyone may leave at any time without giving reasons, and belonging does not affect citizenship (the Declaration; Legal Basis, section "A complement, not a substitute").
+
 III.1
 
 ## A microkernel instead of a monolith
@@ -127,7 +131,7 @@ The heart of the whole model, and the point where most historical systems break.
 
 In an operating system the sovereign is the **user**. Processes exist to serve the user; when a process obstructs the user or hangs, it is terminated - a routine operation, not a tragedy. The deepest bug in almost every design of society is that it *inverts* this relation: the human being becomes a process serving the System - the economy, the nation, the state, the party, the "great cause". People are scheduled around the system's tasks rather than the other way round.
 
-> **First principle:** the human being is the user; institutions are processes. Not the reverse. An institution that has stopped serving people is subject to termination, like a hung process. A people, a state, a corporation, a party, a movement - these are daemons in the background: useful, they run; harmful, they are terminated. No process may declare itself the purpose for which the user exists.
+> **First principle:** the human being is the user; institutions are processes. Not the reverse. An institution that has stopped serving people must be changed or abolished under rules that people have set for that purpose. This applies to every institution - including the Earthlings people itself. No process may declare itself the purpose for which the user exists.
 
 III.3
 
@@ -236,6 +240,10 @@ The key move is to unstick what the word "identity" has glued into one lump: **a
 > **The excluded.** There are always people the system does not verify: the undocumented, the stateless, borderline cases. And here lies the deepest ethical risk: *the more important the login, the more catastrophic exclusion from it*. Personhood that gates rights breeds a class of digital non-persons.
 >
 > **Hence the principle:** uniqueness must be *additive, not gating* - it should unlock the extra, but basic dignity must never require a login. The moment "being human" requires successful authentication, a hell with flawless UX has been built.
+
+> Where Earthlings stands today
+>
+> Our own admission process is also a compromise within this trilemma, and not the best of those described. We chose uniqueness: verification relies on an identity document and a face match; biometric data are not stored, but irreversible hashes of the document data are, so that no one can obtain two earthling passports. There is a single issuer; the same operator confirms the right to vote; votes are linked to a wallet address; someone without identity documents cannot join. So today our root of trust is the state that issued the document, and we partly inherit the lottery of citizenship. The details are in the document "Where We Are Now". Tracks 1 and 2 in Part XII are, first and foremost, work for us.
 
 # Part VI · Module 2. The scheduler-economy: what is in the floor and who pays for the kernel
 
@@ -385,7 +393,7 @@ Nothing here is wholly new. Almost every element has already been tried by someo
 | Georgism (rent on the common) | An exact prototype of "the common is paid for, labour is not". | It loses politically to the holders of rent; the problem is capture of the implementing mechanism. |
 | DAOs, Web3 governance | Live capability permissions, the fork as a fuse, an algorithmic treasury. | Plutocracy (the vote is bought with a token), Sybil attacks, the gap between "code is law" and living justice. |
 | Network states | An attempt to untie belonging from territory and to make exit the foundation. | They gather the wealthy with others like them; they are weak on care for the unprofitable. |
-| Non-territorial peoples | A people without territory is not a fantasy: under declarative theory, existence is a fact of self-founding rather than a gift of recognition. | What is open is not the existence of the subject but external recognition - it accumulates separately and slowly; for groups inside states it runs through those states. |
+| Non-territorial peoples | A people without territory is not a fantasy: whether a community exists is a question of fact, not a gift of recognition, and its lawful formation rests on freedom of association. | What is open is not the existence of the subject but external recognition - it accumulates separately and slowly; for groups inside states it runs through those states. |
 
 > They say it plainly: a single element can be built but breaks at scale, on capture, or on care for the weak. The model's open question is whether the *configuration* will hold where the *parts* fell. There is no answer in advance; it is obtained only by trying.
 
@@ -404,7 +412,7 @@ The value of a model lies not in its answers but in the quality of the questions
 
 > On the work and its support
 >
-> A track is a specific piece of work for the common good: you can carry it out yourself, or you can support it with money or with your own hands. The work is done in the open, in small steps, and every step can be checked. The rules for support are strict: the vote is not for sale, support gives no power over people, and no one promises anything in advance. Helping to get a specific piece of work done is allowed. Using money to buy the direction in which the people is going is not.
+> A track is a specific piece of work for the common good: you can carry it out yourself, or you can support it with money or with your own hands. The work is done in the open, in small steps, and every step can be checked. The rules for support are strict: the vote is not for sale, support gives no power over people, and no one promises anything in advance. Helping to get a specific piece of work done is allowed. Using money to buy the direction the Earthlings people takes is not.
 
 Closing frame
 

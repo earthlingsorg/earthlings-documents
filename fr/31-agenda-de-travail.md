@@ -2,7 +2,7 @@
 
 **L'un des modèles possibles de l'avenir. Non pas un plan à mettre en œuvre, mais un exemple de la manière dont on peut démonter et éprouver l'agencement de la maison commune.**
 
-> Agenda de travail · pour un cercle restreint
+> Agenda de travail · pour les spécialistes
 >
 > Analyse hautement spécialisée · avec toutes ses jointures et toutes ses fissures
 
@@ -58,7 +58,7 @@ Le pouvoir récrit les règles censées le limiter. La capture réglementaire et
 
 Des droits par loterie de naissance
 
-Les permissions sont déterminées non par un principe, mais par la machine sur laquelle une personne a « démarré ». Moralement, cela ne se distingue pas d'un régime d'ordres: l'ordre s'appelle « nationalité ».
+Les permissions sont déterminées non par un principe, mais par la machine sur laquelle une personne a « démarré » - une circonstance qu'elle n'a pas choisie. La littérature parle de « loterie de naissance » (Ayelet Shachar, *The Birthright Lottery*, 2009).
 
 Un système de mise à jour épouvantable
 
@@ -106,6 +106,10 @@ C'est l'argument le plus fort en faveur de quelque chose de comparable à un Ét
 
 # Partie III. L'architecture de « Terra 1.0 »
 
+> Un modèle, et non les règles d'Earthlings
+>
+> Tout ce qui est décrit ci-dessous comme l'agencement de « Terra 1.0 » relève du modèle, et non des règles d'Earthlings. Earthlings lui-même n'a ni territoire, ni fiscalité, ni pouvoir de contrainte, et aucune structure dont on ne puisse sortir: la sortie est libre à tout moment et sans avoir à se justifier, et l'appartenance ne touche pas à la nationalité (Déclaration; Base juridique, section « S'ajouter, non remplacer »).
+
 III.1
 
 ## Un microkernel au lieu d'un monolithe
@@ -127,7 +131,7 @@ C'est le cœur du modèle et le point où la plupart des systèmes historiques c
 
 Dans un système d'exploitation, le souverain est l'**user**. Les processus existent pour servir l'utilisateur; quand un processus gêne l'utilisateur ou se fige, on y met fin - opération ordinaire, non tragédie. Le bogue le plus profond de presque tous les agencements de société est qu'ils *inversent* ce rapport: la personne devient un processus au service du Système - l'économie, la nation, l'État, le parti, le « grand but ». On ordonnance la personne selon les tâches du système, et non l'inverse.
 
-> **Premier principe:** la personne est un user; les institutions sont des processus. Pas l'inverse. Une institution qui a cessé de servir les gens doit être terminée, comme un processus figé. Un peuple, un État, une société, un parti, un mouvement sont des démons en arrière-plan: utiles, ils tournent; nuisibles, ils sont terminés. Aucun processus n'a le droit de se déclarer le but pour lequel l'utilisateur existe.
+> **Premier principe:** la personne est un user; les institutions sont des processus. Pas l'inverse. Une institution qui a cessé de servir les gens doit être modifiée ou abolie selon les règles que les gens ont fixées à cette fin. Cela vaut pour toute institution, y compris pour le peuple des Earthlings lui-même. Aucun processus n'a le droit de se déclarer le but pour lequel l'utilisateur existe.
 
 III.3
 
@@ -236,6 +240,10 @@ Le geste clé est de décoller ce que le mot « identité » a aggloméré en un
 > **Les exclus.** Il y a toujours des gens que le système ne vérifie pas: sans documents, apatrides, cas limites. Et là se trouve le risque éthique le plus profond: *plus le login est important, plus l'exclusion est catastrophique*. Une personnalité qui conditionne des droits engendre une classe de non-personnes numériques.
 >
 > **D'où ce principe:** l'unicité doit être *additive et non conditionnante* - elle doit ouvrir un supplément, mais la dignité de base ne doit jamais exiger un login. Dès que « être un être humain » exige une authentification réussie, on a bâti un enfer à l'expérience utilisateur impeccable.
+
+> Où se situe aujourd'hui Earthlings lui-même
+>
+> Notre propre mode d'admission est, lui aussi, un compromis à l'intérieur de ce trilemme, et pas le meilleur de ceux qui sont décrits. Nous avons choisi l'unicité: la vérification s'appuie sur un document d'identité et sur une comparaison du visage; la biométrie n'est pas conservée, mais des hachages irréversibles des données du document le sont, afin que personne ne puisse obtenir deux passeports earthling. Il n'y a qu'un seul émetteur; le même opérateur confirme le droit de vote; les votes sont liés à l'adresse du portefeuille; une personne sans documents ne peut pas entrer. Aujourd'hui, notre racine de confiance est donc l'État qui a délivré le document, et nous héritons en partie de la loterie de la nationalité. Le détail figure dans le document « Où nous en sommes ». Les pistes 1 et 2 de la Partie XII sont d'abord des tâches pour nous-mêmes.
 
 # Partie VI · Module 2. L'ordonnanceur-économie: ce qu'il y a dans le plancher et qui paie le kernel
 
@@ -385,7 +393,7 @@ Rien ici n'est entièrement nouveau. Presque chaque élément a déjà été ess
 | Géorgisme (rente sur le commun) | Préfiguration exacte du « le commun se paie, le travail non ». | Politiquement perdant face aux détenteurs de la rente; le problème est la capture du mécanisme de mise en œuvre. |
 | DAO, gouvernance Web3 | Des permissions capability vivantes, un fusible fork, un trésor algorithmique. | Ploutocratie (la voix s'achète par le jeton), attaques Sybil, écart entre « code = loi » et justice vivante. |
 | États-réseaux | Une tentative de détacher l'appartenance du territoire et d'ériger la sortie en fondement. | Ils rassemblent des riches semblables avec des riches semblables; ils sont faibles pour prendre soin des non rentables. |
-| Peuples non territoriaux | Un peuple sans territoire n'est pas une fantaisie: sous la théorie déclarative, l'existence est un fait d'auto-constitution et non un don de la reconnaissance. | Ce qui est ouvert n'est pas l'existence du sujet, mais la reconnaissance extérieure: elle s'accumule à part et lentement; pour les groupes situés à l'intérieur d'États, elle passe par ces États. |
+| Peuples non territoriaux | Un peuple sans territoire n'est pas une fantaisie: l'existence d'une communauté est une question de fait et non un don de la reconnaissance; la licéité de sa formation découle de la liberté d'association. | Ce qui est ouvert n'est pas l'existence du sujet, mais la reconnaissance extérieure: elle s'accumule à part et lentement; pour les groupes situés à l'intérieur d'États, elle passe par ces États. |
 
 > Elles le disent franchement: un élément isolé est réalisable, mais il casse à l'échelle, sur la capture, ou sur le soin des faibles. La question ouverte du modèle est de savoir si la *configuration* tiendra là où les *détails* sont tombés. Il n'y a pas de réponse à l'avance; elle ne s'obtient que par l'essai.
 

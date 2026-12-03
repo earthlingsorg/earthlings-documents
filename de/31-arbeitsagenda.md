@@ -2,7 +2,7 @@
 
 **Eines der möglichen Modelle der Zukunft. Kein Bauplan, der einzuführen wäre, - ein Muster dafür, wie sich der Aufbau des gemeinsamen Hauses überhaupt zerlegen und erproben lässt.**
 
-> Arbeitsagenda · für einen engen Kreis
+> Arbeitsagenda · für Fachleute
 >
 > Eine fachlich enge Zerlegung · mit allen Fugen und Rissen
 
@@ -58,7 +58,7 @@ Die Macht schreibt die Regeln um, die eben sie beschränken sollen. Die Übernah
 
 Rechte nach der Geburtslotterie
 
-Die Berechtigungen bestimmt kein Grundsatz, sondern die Maschine, auf der ein Mensch hochgefahren ist. Sittlich ist das von einer Ständeordnung nicht zu unterscheiden - der Stand heißt „Staatsangehörigkeit“.
+Die Berechtigungen bestimmt kein Grundsatz, sondern die Maschine, auf der ein Mensch hochgefahren ist - ein Umstand, den er nicht gewählt hat. In der Literatur heißt das „Geburtslotterie“ (Ayelet Shachar, *The Birthright Lottery*, 2009).
 
 Ein schrecklicher Updater
 
@@ -106,6 +106,10 @@ Das ist das stärkste Argument für etwas Staatsähnliches, und es wird am selte
 
 # Teil III. Die Architektur von „Terra 1.0“
 
+> Ein Modell, keine Regeln von Earthlings
+>
+> Alles, was im Folgenden als Aufbau von „Terra 1.0“ beschrieben wird, ist eine Eigenschaft des Modells und keine Regel von Earthlings. Earthlings selbst hat weder ein Gebiet noch Steuern noch Zwangsgewalt, und es gibt keine Struktur, die man nicht verlassen kann: Der Austritt steht jederzeit und ohne Angabe von Gründen frei, und die Zugehörigkeit berührt die Staatsangehörigkeit nicht (Erklärung; Die Rechtsgrundlage, Abschnitt „Ergänzung, nicht Ersetzung“).
+
 III.1
 
 ## Ein Mikrokern statt eines Monolithen
@@ -127,7 +131,7 @@ Das Herzstück des ganzen Modells und der Punkt, an dem die meisten geschichtlic
 
 Im Betriebssystem ist der Souverän der **user**. Die Prozesse bestehen, um dem Benutzer zu dienen; wenn ein Prozess den Benutzer stört oder hängt, wird er beendet - ein üblicher Vorgang und kein Trauerspiel. Der tiefste Bug fast aller Gesellschaftsordnungen besteht darin, dass sie dieses Verhältnis *umkehren*: Der Mensch wird zum Prozess, der dem System dient - der Wirtschaft, der Nation, dem Staat, der Partei, dem „großen Ziel“. Der Mensch wird für die Aufgaben des Systems verplant und nicht umgekehrt.
 
-> **Der erste Grundsatz:** Der Mensch ist der user; die Einrichtungen sind Prozesse. Nicht umgekehrt. Eine Einrichtung, die aufgehört hat, den Menschen zu dienen, ist zu beenden wie ein hängender Prozess. Volk, Staat, Unternehmen, Partei, Bewegung sind Dämonen im Hintergrund: nützen sie, laufen sie; schaden sie, werden sie beendet. Kein Prozess ist befugt, sich zu dem Ziel zu erklären, um dessentwillen der Benutzer besteht.
+> **Der erste Grundsatz:** Der Mensch ist der user; die Einrichtungen sind Prozesse. Nicht umgekehrt. Eine Einrichtung, die aufgehört hat, den Menschen zu dienen, ist nach den Regeln zu ändern oder aufzuheben, die die Menschen dafür festgelegt haben. Das gilt für jede Einrichtung - auch für das Volk der Earthlings selbst. Kein Prozess ist befugt, sich zu dem Ziel zu erklären, um dessentwillen der Benutzer besteht.
 
 III.3
 
@@ -236,6 +240,10 @@ Der Schlüsselzug besteht darin, das zu entkleben, was das Wort „Identität“
 > **Die Ausgeschlossenen.** Es gibt immer Menschen, die das System nicht prüft: ohne Papiere, Staatenlose, Grenzfälle. Und hier liegt das tiefste sittliche Risiko: *Je wichtiger das Login, desto verheerender der Ausschluss aus ihm.* Eine Personalität, die Rechte an ein Tor bindet, erzeugt eine Klasse digitaler Nichtmenschen.
 >
 > **Daraus der Grundsatz:** Die Einmaligkeit muss *hinzufügend und nicht torhütend* sein - sie soll Zusätzliches öffnen, doch die grundlegende Würde darf niemals ein Login verlangen. Sobald „ein Mensch zu sein“ eine erfolgreiche Authentifizierung verlangt, ist eine Hölle mit tadelloser Bedienoberfläche gebaut.
+
+> Wo Earthlings heute selbst steht
+>
+> Auch unser eigener Zugang ist ein Kompromiss innerhalb dieses Trilemmas, und nicht der beste der beschriebenen. Wir haben uns für die Einmaligkeit entschieden: Die Prüfung stützt sich auf ein Ausweispapier und einen Gesichtsabgleich; biometrische Daten werden nicht gespeichert, wohl aber unumkehrbare Hashes der Dokumentdaten, damit niemand zwei Earthling-Pässe erhalten kann. Es gibt nur einen Aussteller; derselbe Betreiber bestätigt das Stimmrecht; die Stimmen sind mit der Adresse einer Geldbörse verknüpft; wer keine Papiere hat, kommt nicht hinein. Heute ist also der Staat, der das Dokument ausgestellt hat, unsere Wurzel des Vertrauens, und die Lotterie der Staatsangehörigkeit erben wir zum Teil. Einzelheiten stehen im Dokument „Wo wir jetzt stehen“. Die Spuren 1 und 2 aus Teil XII sind in erster Linie Aufgaben für uns selbst.
 
 # Teil VI · Modul 2. Der Scheduler als Wirtschaft: was im Floor steht und wer den Kern bezahlt
 
@@ -385,7 +393,7 @@ Nichts hier ist als Ganzes neu. Fast jeden Bestandteil hat schon jemand im Leben
 | Georgismus (Rente auf das Gemeinsame) | Ein genaues Vorbild für „das Gemeinsame wird bezahlt, die Arbeit nicht“. | Unterliegt politisch den Eigentümern der Rente; das Problem ist die Übernahme des Einführungsmechanismus. |
 | DAO, Web3-Verwaltung | Lebende capability-Berechtigungen, der Fork als Sicherung, eine algorithmische Kasse. | Plutokratie (die Stimme wird mit dem Token gekauft), Sybil-Angriffe, der Bruch zwischen „Code = Gesetz“ und lebendiger Gerechtigkeit. |
 | Netzwerkstaaten | Der Versuch, die Zugehörigkeit vom Gebiet zu lösen und den Austritt zur Grundlage zu machen. | Sie sammeln Ähnliche und Reiche mit Ähnlichen und Reichen; sie sind schwach in der Sorge um die Unrentablen. |
-| Nichtterritoriale Völker | Ein Volk ohne Gebiet ist keine Erfindung: Unter der deklaratorischen Theorie ist das Bestehen eine Tatsache der Selbstkonstituierung und kein Geschenk der Anerkennung. | Offen ist nicht das Bestehen des Trägers, sondern die äußere Anerkennung - sie häuft sich gesondert und langsam an; bei Gruppen innerhalb von Staaten läuft sie über eben diese Staaten. |
+| Nichtterritoriale Völker | Ein Volk ohne Gebiet ist keine Erfindung: Ob eine Gemeinschaft besteht, ist eine Tatsachenfrage und kein Geschenk der Anerkennung; die Rechtmäßigkeit ihres Entstehens ergibt sich aus der Vereinigungsfreiheit. | Offen ist nicht das Bestehen des Trägers, sondern die äußere Anerkennung - sie häuft sich gesondert und langsam an; bei Gruppen innerhalb von Staaten läuft sie über eben diese Staaten. |
 
 > Sie sagen unmittelbar: Ein einzelner Bestandteil ist umsetzbar, bricht aber am Maßstab, an der Übernahme oder an der Sorge um die Schwachen. Die offene Frage des Modells lautet, ob die *Konfiguration* dort hält, wo die *Einzelteile* fielen. Eine Antwort im Voraus gibt es nicht; sie wird nur durch den Versuch gewonnen.
 
