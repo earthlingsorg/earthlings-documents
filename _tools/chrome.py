@@ -410,8 +410,11 @@ def _trans(lang):
 # китайский и арабский: слово «Earthlings» стоит в заголовках на любом языке.
 # Кириллица добавляется русскому. Подмножества для остальных письменностей не
 # перечисляются: они мелкие, лежат ниже сгиба и подменой не мозолят глаз.
-PRELOAD = ['Montserrat-latin.woff2', 'Cormorant-latin.woff2']
-PRELOAD_BY_LANG = {'ru': ['Montserrat-cyrillic.woff2', 'Cormorant-cyrillic.woff2']}
+# С 2026-12-05 шрифты статичные (make_static_fonts.py), по файлу на жирность.
+# Заранее грузятся три начертания первого экрана: текст (Montserrat 400),
+# слово Earthlings в шапке (Montserrat 800) и заголовки (Cormorant 500).
+PRELOAD = ['Montserrat-400-latin.woff2', 'Montserrat-800-latin.woff2', 'Cormorant-500-latin.woff2']
+PRELOAD_BY_LANG = {'ru': ['Montserrat-400-cyrillic.woff2', 'Cormorant-500-cyrillic.woff2']}
 
 
 def font_preloads(lang):

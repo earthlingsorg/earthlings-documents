@@ -57,7 +57,9 @@ BRAND_WEIGHT = 800
 BRAND_TRACKING = -0.016   # letter-spacing из chrome.css, в em на знак
 FACES = {
     'nav':   [(r'C:\Windows\Fonts\verdanab.ttf', None)],
-    'brand': [(os.path.join(FONTS, 'Montserrat-latin.woff2'), BRAND_WEIGHT)],
+    # С 2026-12-05 шрифты сайта статичные (make_static_fonts.py): файл 800 уже
+    # закреплён на нужной жирности, переменную ось задавать не нужно.
+    'brand': [(os.path.join(FONTS, 'Montserrat-%d-latin.woff2' % BRAND_WEIGHT), None)],
 }
 
 # Точки проверки. Первая - порог, ниже которого показывается бургер.
