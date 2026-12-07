@@ -328,6 +328,11 @@ body {
 }
 .docs a:hover .n, .docs a:focus-visible .n { color: var(--link); }
 .docs .t { flex: 1 1 auto; }
+/* Строка под перечнем библиотеки: ссылка на отчёт о корпусе (/corpus/).
+   Вторичная по смыслу, поэтому мельче и приглушена; цвета - только токены. */
+.library-more { margin: var(--gap-lg) 0 0; font-size: var(--fs-label); color: var(--ink-soft); }
+.library-more a { color: inherit; }
+.library-more a:hover, .library-more a:focus-visible { color: var(--link); }
 
 /* --- статьи и эссе --------------------------------------------------------
    Страница /essays/. Раскладку берёт у .library, а список свой: у записи три

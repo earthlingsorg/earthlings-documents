@@ -2399,6 +2399,14 @@ def write_library_v2(lang, titles, dry=False):
         '<ul class="docs">',
     ] + rows + [
         '</ul>',
+        # Ссылка на отчёт о корпусе - с 2026-12-07. На /corpus/ (все 28
+        # текстов, объёмы по языкам, приёмка переводов) не вела ни одна
+        # страница, и ИИ-исследователь не смог подтвердить число документов.
+        # Подпись английская на всех девяти - как у /essays/ и /verification/:
+        # подпись говорит на языке страницы за ссылкой, а она только английская.
+        '<p class="library-more"><a href="/corpus/" lang="en" dir="ltr">'
+        'The corpus and its acceptance: all 28 texts, word counts by language, '
+        'translation checks</a></p>',
         '</main>',
         chrome.footer_html(lang, doc_href=href,
                            has_doc=lambda n: has_doc(n, lang)),
@@ -3013,9 +3021,20 @@ def write_sitemap_v2(titles, dry=False):
     carried = [u for _, urls in sorted(carried_by_kind.items()) for u in urls]
     body.extend(carried)
 
+    # Языковые версии (hreflang) в сайтмап не пишутся - с 2026-12-07.
+    #
+    # Они уже стоят в <head> каждой страницы (их стережёт check_hreflang в
+    # preflight_launch.py), а поисковик берёт их из любого из двух мест. В
+    # сайтмапе они были дублем: 3 636 строк на 393 адреса, 500 КБ вместо 76.
+    # Цена дубля оказалась не в байтах: ИИ-исследователь, проверявший корпус
+    # по просьбе читателя, сайтмап не осилил и записал «ошибка доступа».
+    # Чистим на выходе, а не в alts(): переносимые блоки топиков приходят из
+    # прежнего файла готовыми, вместе со своими строками hreflang.
+    body = ['\n'.join(l for l in b.split('\n') if '<xhtml:link' not in l)
+            for b in body]
+
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
-           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
-           '        xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
            '',
            '  <!-- Собран build_site_docs.py из SLUGS, CHAIN и LANGS_BY_DOC.',
            '       Руками не править: правка переживёт ровно до следующей сборки.',
@@ -3040,6 +3059,11 @@ def write_sitemap_v2(titles, dry=False):
     assert not numeric, (u'в сайтмапе %d числовых адресов документов: %s'
                          % (len(numeric), numeric[:3]))
     assert docs >= 150, u'документов в сайтмапе всего %d - похоже, сборка сломалась' % docs
+    # Заслон на класс: сайтмап обязан оставаться читаемым для инструментов,
+    # у которых предел на размер ответа. Бюджет с запасом вдвое к нынешним 76 КБ.
+    assert '<xhtml:link' not in text, u'в сайтмапе снова строки hreflang'
+    assert len(text.encode('utf-8')) < 160 * 1024, (
+        u'сайтмап %d КБ - больше бюджета 160 КБ' % (len(text.encode('utf-8')) // 1024))
 
     dst = os.path.join(SITE, '_v2', 'sitemap.xml')
 
