@@ -1482,6 +1482,10 @@ HEAD_ICONS = '\n'.join([
     '<link rel="apple-touch-icon" href="/images/icon-192.png">',
     '<link rel="manifest" href="/manifest.json">',
     '<meta name="theme-color" content="#14285e">',
+    # Краткое описание сайта для ИИ-инструментов (соглашение llms.txt). На файл
+    # до 2026-12-07 не ссылалось ничего: его находил только тот, кто знал адрес.
+    # rel="help", а не alternate: это не другая версия страницы.
+    '<link rel="help" type="text/plain" href="/llms.txt" title="llms.txt">',
 ])
 
 # Локаль для соцсетей. Facebook и Open Graph ждут форму language_TERRITORY;
