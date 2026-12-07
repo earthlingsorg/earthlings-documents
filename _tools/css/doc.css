@@ -220,6 +220,12 @@ body {
 }
 .sheet th, .sheet td { border: var(--border); padding: .5rem .7rem; text-align: left; vertical-align: top; }
 .sheet th { background: var(--bg-alt); font-weight: 600; }
+/* Отчёт о приёмке корпуса (/corpus/, build_corpus_page.py): подпись над
+   таблицей, числовые столбцы по правому краю, вводные абзацы приглушены. */
+.sheet caption { caption-side: top; text-align: start; padding-bottom: var(--gap-xs); font-size: var(--fs-label); color: var(--ink-soft); }
+.sheet th.n, .sheet td.n { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sheet td.doc-name { min-width: 16rem; }
+.sheet .lead { color: var(--ink-soft); }
 
 /* --- переход к соседним документам --------------------------------------- */
 .seo-prev-next {
