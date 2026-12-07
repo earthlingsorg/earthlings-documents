@@ -84,6 +84,9 @@ body {
   color: var(--ink-soft); line-height: 1.5;
 }
 .lag-note p { margin: 0; }
+.sheet .doc-revised { display: flex; flex-wrap: wrap; gap: var(--gap-xs) var(--gap-md); margin: var(--gap-lg) 0 0; padding-top: var(--gap-md); border-top: 1px solid var(--rule); font-size: var(--fs-label); color: var(--ink-soft); }
+.doc-revised a { color: inherit; }
+.doc-revised a:hover, .doc-revised a:focus-visible { color: var(--link); }
 .lag-note p + p { margin-top: var(--gap-xs); }
 .lag-note-links { display: flex; flex-wrap: wrap; gap: var(--gap-xs) var(--gap-md); }
 [dir="rtl"] .lag-note { border-left: 0; border-right: 3px solid var(--link); }

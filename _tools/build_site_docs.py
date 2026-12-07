@@ -21,6 +21,7 @@ CSS не дублируется в каждый файл: правила вын�
   python build_site_docs.py all                   весь корпус
 """
 import io, os, re, sys, html, json, argparse, subprocess, datetime
+from urllib.parse import quote
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import md2doc
@@ -1558,6 +1559,8 @@ UI = {
         'next': 'Далее →',
         'nav_aria': 'Навигация по документам',
         'all_docs': 'Все документы',
+        'revised': 'Последнее изменение:',
+        'history': 'История правок',
     },
     'en': {
         'toc': 'Contents',
@@ -1565,6 +1568,8 @@ UI = {
         'next': 'Next →',
         'nav_aria': 'Document navigation',
         'all_docs': 'All documents',
+        'revised': 'Last revised:',
+        'history': 'Revision history',
     },
     'de': {
         'toc': 'Inhalt',
@@ -1572,6 +1577,8 @@ UI = {
         'next': 'Weiter →',
         'nav_aria': 'Navigation durch die Dokumente',
         'all_docs': 'Alle Dokumente',
+        'revised': 'Zuletzt geändert:',
+        'history': 'Änderungsverlauf',
     },
     'fr': {
         'toc': 'Sommaire',
@@ -1579,6 +1586,8 @@ UI = {
         'next': 'Suivant →',
         'nav_aria': 'Navigation dans les documents',
         'all_docs': 'Tous les documents',
+        'revised': 'Dernière modification :',
+        'history': 'Historique des modifications',
     },
     'es': {
         'toc': 'Índice',
@@ -1586,6 +1595,8 @@ UI = {
         'next': 'Siguiente →',
         'nav_aria': 'Navegación por los documentos',
         'all_docs': 'Todos los documentos',
+        'revised': 'Última modificación:',
+        'history': 'Historial de cambios',
     },
     # Заглавных букв в мхедрули нет, и строки интерфейса набраны строчными:
     # прописная в начале - явление чужого письма. Регистр надстрочников рисует
@@ -1596,6 +1607,8 @@ UI = {
         'next': 'შემდეგი →',
         'nav_aria': 'დოკუმენტებში ნავიგაცია',
         'all_docs': 'ყველა დოკუმენტი',
+        'revised': 'ბოლო ცვლილება:',
+        'history': 'ცვლილებების ისტორია',
     },
     'zh': {
         'toc': '目录',
@@ -1603,6 +1616,8 @@ UI = {
         'next': '下一篇 →',
         'nav_aria': '文件导航',
         'all_docs': '全部文件',
+        'revised': '最后修改：',
+        'history': '修订历史',
     },
     # Арабский - единственный язык корпуса, который читается справа налево, и
     # СТРЕЛКИ ЗДЕСЬ ЗЕРКАЛЬНЫЕ. U+2190 и U+2192 не входят в число символов,
@@ -1618,6 +1633,8 @@ UI = {
         'next': 'التالي ←',
         'nav_aria': 'التنقل بين الوثائق',
         'all_docs': 'كل الوثائق',
+        'revised': 'آخر تعديل:',
+        'history': 'سجل التعديلات',
     },
     # Хинди читается слева направо, стрелки обычные - зеркалить их, как в
     # арабском, не нужно. Заглавных букв в деванагари нет, поэтому вопроса
@@ -1630,6 +1647,8 @@ UI = {
         # Совпадает знак в знак с EXTRA['all_docs']['hi'] в chrome.py:
         # одна и та же надпись в двух местах обязана быть одной строкой.
         'all_docs': 'सभी दस्तावेज़',
+        'revised': 'अंतिम संशोधन:',
+        'history': 'संशोधन इतिहास',
     },
 }
 
@@ -2094,6 +2113,30 @@ def has_doc(num, lang):
     return lang in LANGS_BY_DOC.get(num, ALL_LANGS)
 
 
+
+# GitHub: история правок одного мастера. Публичный репозиторий корпуса.
+HISTORY_BASE = 'https://github.com/earthlingsorg/earthlings-documents/commits/main/'
+
+
+def revised_html(num, lang):
+    u"""Строка «Последнее изменение: <дата> | История правок» под документом.
+
+    Добавлено 2026-12-07 после внешней экспертизы сайта: читателю и ИИ нужно
+    знать, какую редакцию он читает, а корпус правится до голосования. Дата -
+    та же, что lastmod в сайтмапе (_dated по мастеру языка), чтобы два места
+    не расходились. Ссылка ведёт на историю коммитов этого мастера на GitHub.
+    """
+    rels = _master_paths(lang, [num])
+    assert rels, u'нет мастера для %s/%s - датировать нечего' % (lang, num)
+    date = _dated(rels)
+    assert re.match(r'^\d{4}-\d{2}-\d{2}$', date), date
+    href = HISTORY_BASE + quote(rels[0])
+    return ('<p class="doc-revised col"><span>%s <time datetime="%s" dir="ltr">'
+            '%s</time></span> <a href="%s" rel="noopener">%s</a></p>'
+            % (html.escape(ui(lang, 'revised')), date, date, href,
+               html.escape(ui(lang, 'history'))))
+
+
 def build_doc_v2(num, doc, head, toc, body, titles, lang):
     """Страница в новом оформлении: статическая обвязка вместо веб-компонентов.
 
@@ -2122,6 +2165,7 @@ def build_doc_v2(num, doc, head, toc, body, titles, lang):
         # документа без отставания пустая строка иначе меняла бы каждую из
         # 225 страниц одной лишней строкой.
         head + lag_note_html(num, lang), toc, body,
+        revised_html(num, lang),
         '</div>',
         prev_next_html(num, titles, lang),
         '</main>',
