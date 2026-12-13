@@ -12,7 +12,7 @@ El texto se adopta mediante votación de las personas que han verificado su iden
 
 Los principios que establece la parte I de la Declaración se proponen como condición de la constitución: el pueblo lo constituyen únicamente quienes los han aceptado voluntariamente, y quien no esté conforme es libre de no firmar. Por ello no se examinan las propuestas dirigidas a derogarlos o restringirlos. Las propuestas de precisar sus redacciones, de completar la parte I y las propuestas sobre cualesquiera otras disposiciones se examinan en pie de igualdad con todas las demás.
 
-Los plazos, el procedimiento de presentación y examen de las propuestas, los requisitos de participación en la votación y los umbrales de adopción están establecidos en el documento «El período constituyente».
+Los plazos, el procedimiento de presentación y examen de las propuestas, los requisitos de participación en la votación y los umbrales de adopción están establecidos en el documento «[El período constituyente](https://earth-lings.org/documents/es/es20-periodo-constituyente.html)».
 
 La presente sección pierde vigencia en el momento de la adopción y no se reproduce en la versión adoptada. El artículo 12 se completa el día de la adopción y permanece en el texto para siempre.
 

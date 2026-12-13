@@ -12,7 +12,7 @@ Der Text wird durch Abstimmung der Menschen angenommen, die ihre Identität nach
 
 Die Grundsätze, die Teil I der Erklärung festlegt, werden als Bedingung der Konstituierung vorgeschlagen: Das Volk wird nur von denjenigen konstituiert, die sie freiwillig angenommen haben, und wer nicht zustimmt, ist frei, nicht zu unterzeichnen. Vorschläge, die auf ihre Aufhebung oder Einschränkung zielen, werden deshalb nicht behandelt. Vorschläge zur Präzisierung ihrer Formulierungen, zur Ergänzung von Teil I und Vorschläge zu allen sonstigen Bestimmungen werden gleichrangig mit allen übrigen behandelt.
 
-Die Fristen, das Verfahren für die Einreichung und die Behandlung von Vorschlägen, die Voraussetzungen für die Teilnahme an der Abstimmung und die Schwellen für die Annahme sind im Dokument „Die Gründungsphase“ festgelegt.
+Die Fristen, das Verfahren für die Einreichung und die Behandlung von Vorschlägen, die Voraussetzungen für die Teilnahme an der Abstimmung und die Schwellen für die Annahme sind im Dokument „[Die Gründungsphase](https://earth-lings.org/documents/de/de20-gruendungsphase.html)“ festgelegt.
 
 Dieser Abschnitt tritt mit der Annahme außer Kraft und wird in der angenommenen Fassung nicht wiedergegeben. Artikel 12 wird am Tag der Annahme ausgefüllt und bleibt dauerhaft im Text.
 

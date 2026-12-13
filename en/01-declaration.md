@@ -12,7 +12,7 @@ The text is adopted by a vote of people who have confirmed their identity, on th
 
 The principles set out in Part I of the Declaration are offered as a condition on which the people is constituted: only those who have voluntarily accepted them constitute the people, and whoever disagrees is free not to sign. Proposals to abolish or narrow them are therefore not considered. Proposals to refine their wording, to add to Part I, or on any other provision are considered on the same footing as all others.
 
-The deadlines, the procedure for submitting and considering proposals, the requirements for taking part in the vote, and the thresholds for adoption are set out in the document "The Founding Period".
+The deadlines, the procedure for submitting and considering proposals, the requirements for taking part in the vote, and the thresholds for adoption are set out in the document "[The Founding Period](https://earth-lings.org/documents/en/en20-the-founding-period.html)".
 
 This section ceases to have effect upon adoption and is not reproduced in the adopted edition. Article 12 is filled in on the day of adoption and remains in the text permanently.
 

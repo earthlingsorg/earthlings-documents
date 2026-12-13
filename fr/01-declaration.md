@@ -12,7 +12,7 @@ Le texte est adopté par le vote de personnes ayant fait vérifier leur identit�
 
 Les principes établis par la Partie I de la Déclaration sont proposés comme condition de la constitution du peuple: ne le constituent que ceux qui les ont acceptés volontairement, et celui qui n'y consent pas est libre de ne pas signer. C'est pourquoi les propositions qui tendent à les abroger ou à les restreindre ne sont pas examinées. Les propositions qui tendent à préciser leur rédaction, à compléter la Partie I, ainsi que les propositions portant sur toute autre disposition, sont examinées au même titre que toutes les autres.
 
-Les délais, la procédure de dépôt et d'examen des propositions, les conditions de participation au vote et les seuils d'adoption sont établis par le document « La période constituante ».
+Les délais, la procédure de dépôt et d'examen des propositions, les conditions de participation au vote et les seuils d'adoption sont établis par le document « [La période constituante](https://earth-lings.org/documents/fr/fr20-periode-constituante.html) ».
 
 La présente section cesse de produire effet dès l'adoption et n'est pas reproduite dans la version adoptée. L'article 12 est complété le jour de l'adoption et demeure dans le texte à jamais.
 
