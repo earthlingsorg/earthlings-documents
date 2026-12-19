@@ -36,7 +36,7 @@ La théorie proposée ne prétend pas établir une définition juridique univers
 
 ---
 
-# I. POSITION DU PROBLÈME
+# I. Position du problème
 
 ## 1. L'existence est décrite. La genèse appelle une explication
 
@@ -94,7 +94,7 @@ Le besoin d'une telle étude a déjà été exprimé. La réunion d'experts de l
 
 ---
 
-# II. LE PEUPLE EN TANT QUE SUJET COLLECTIF
+# II. Le peuple en tant que sujet collectif
 
 ## 4. Un ensemble de personnes et une communauté humaine
 
@@ -164,7 +164,7 @@ Cette distinction relève de la théorie; ce n'est pas une classification juridi
 
 ---
 
-# III. L'IDENTITÉ COLLECTIVE
+# III. L'identité collective
 
 ## 7. L'identité comme fondement de la communauté
 
@@ -229,7 +229,7 @@ C'est pourquoi l'identité collective doit être considérée à la fois comme f
 
 ---
 
-# IV. LES TRAITS SUBJECTIFS ET OBJECTIFS D'UN PEUPLE
+# IV. Les traits subjectifs et objectifs d'un peuple
 
 ## 10. Les deux dimensions de l'existence d'un peuple
 
@@ -305,7 +305,7 @@ Mais dans une appréciation juridique concrète, le poids de chaque trait est d�
 
 ---
 
-# V. LE TERRITOIRE ET LES CONDITIONS HISTORIQUES DE LA FORMATION DES PEUPLES
+# V. Le territoire et les conditions historiques de la formation des peuples
 
 ## 14. Le territoire comme facteur historique
 
@@ -373,7 +373,7 @@ Par conséquent, la question de savoir si une communauté non territoriale peut 
 
 ---
 
-# VI. LA CONSTITUTION VOLONTAIRE
+# VI. La constitution volontaire
 
 ## 18. Du choix individuel à l'appartenance commune
 
@@ -447,7 +447,7 @@ Ernest Renan, dans sa conférence « Qu'est-ce qu'une nation? » (1882), a dit q
 
 ---
 
-# VII. L'INSTITUTIONNALISATION DE LA QUALITÉ DE SUJET COLLECTIF
+# VII. L'institutionnalisation de la qualité de sujet collectif
 
 ## 22. De l'appartenance à la capacité d'agir
 
@@ -523,7 +523,7 @@ Par conséquent, l'architecture institutionnelle d'une communauté qui se forme 
 
 ---
 
-# VIII. UN ORDRE COLLECTIF SANS CONTRAINTE
+# VIII. Un ordre collectif sans contrainte
 
 ## 26. La contrainte et l'ordre normatif
 
@@ -586,7 +586,7 @@ Une communauté qui prive les participants de la possibilité d'exprimer libreme
 
 ---
 
-# IX. UN MODÈLE DYNAMIQUE DE LA GENÈSE D'UN PEUPLE
+# IX. Un modèle dynamique de la genèse d'un peuple
 
 ## 29. Des traits statiques au processus
 
@@ -704,7 +704,7 @@ Il permet d'établir quels éléments sont déjà formés, lesquels manquent enc
 
 ---
 
-# X. L'OBSERVABILITÉ ET LA PREUVE DE LA GENÈSE COLLECTIVE
+# X. L'observabilité et la preuve de la genèse collective
 
 ## 35. De la reconstruction historique à l'observation directe
 
@@ -815,7 +815,7 @@ Ces conclusions ne découlent pas automatiquement les unes des autres.
 
 ---
 
-# XI. DE LA COMMUNAUTÉ SOCIALE À LA QUALIFICATION JURIDIQUE
+# XI. De la communauté sociale à la qualification juridique
 
 ## 40. Cinq questions à ne pas confondre
 
@@ -894,7 +894,7 @@ Ces objections ne doivent pas être écartées par des hypothèses théoriques. 
 
 ---
 
-# XII. LES CAS HISTORIQUES ET LES LIMITES DES ANALOGIES
+# XII. Les cas historiques et les limites des analogies
 
 ## 44. Tuvalu: la préservation d'un sujet existant
 
@@ -943,7 +943,7 @@ La théorie de la constitution volontaire doit se construire non par une sélect
 
 ---
 
-# XIII. LES CONDITIONS ET LES LIMITES DE LA THÉORIE PROPOSÉE
+# XIII. Les conditions et les limites de la théorie proposée
 
 ## 48. La constitution volontaire est l'une des voies de la genèse d'un peuple
 
@@ -999,7 +999,7 @@ Cette frontière est essentielle à la probité scientifique de la théorie prop
 
 ---
 
-# XIV. LA PORTÉE DE LA THÉORIE POUR L'ÉTUDE DE NOUVELLES FORMES DE COLLECTIVITÉ
+# XIV. La portée de la théorie pour l'étude de nouvelles formes de collectivité
 
 ## 53. Une nouvelle manière de poser la question
 
@@ -1053,7 +1053,7 @@ Sa légitimité doit reposer sur le caractère volontaire, une participation ré
 
 ---
 
-# XV. QUESTIONS OUVERTES POUR LA SUITE DE LA RECHERCHE
+# XV. Questions ouvertes pour la suite de la recherche
 
 Le modèle proposé ne clôt pas le problème de la naissance volontaire d'un peuple. Au contraire, il permet de définir plus précisément les questions qui appellent une élaboration scientifique et juridique plus poussée.
 
@@ -1085,7 +1085,7 @@ Ces questions n'ont pas de réponse unique toute prête. Les poser constitue une
 
 ---
 
-# XVI. CONCLUSION
+# XVI. Conclusion
 
 Le peuple a été traditionnellement envisagé surtout comme une communauté historiquement formée, dont l'existence est attestée par l'origine, le territoire, la langue, la culture, une mémoire commune et d'autres traits formés sur une longue durée.
 

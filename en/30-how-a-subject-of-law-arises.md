@@ -36,7 +36,7 @@ The theory proposed here does not claim to establish a universal legal definitio
 
 ---
 
-# I. THE PROBLEM
+# I. The problem
 
 ## 1. Existence has been described. Becoming requires explanation
 
@@ -94,7 +94,7 @@ The need for such a study has been stated before. The UNESCO International Meeti
 
 ---
 
-# II. A PEOPLE AS A COLLECTIVE SUBJECT
+# II. A people as a collective subject
 
 ## 4. An aggregate of individuals and a human community
 
@@ -164,7 +164,7 @@ This distinction is a theoretical one, not a ready-made legal classification. In
 
 ---
 
-# III. COLLECTIVE IDENTITY
+# III. Collective identity
 
 ## 7. Identity as the basis of a community
 
@@ -229,7 +229,7 @@ Collective identity must therefore be treated both as a ground of the founding a
 
 ---
 
-# IV. SUBJECTIVE AND OBJECTIVE FEATURES OF A PEOPLE
+# IV. Subjective and objective features of a people
 
 ## 10. Two dimensions of a people's existence
 
@@ -305,7 +305,7 @@ In any particular legal assessment, however, the weight of each feature is deter
 
 ---
 
-# V. TERRITORY AND THE HISTORICAL CONDITIONS UNDER WHICH PEOPLES FORMED
+# V. Territory and the historical conditions under which peoples formed
 
 ## 14. Territory as a historical factor
 
@@ -373,7 +373,7 @@ It follows that the question whether a non-territorial community can be classifi
 
 ---
 
-# VI. VOLUNTARY CONSTITUTION
+# VI. Voluntary constitution
 
 ## 18. From individual choice to common belonging
 
@@ -447,7 +447,7 @@ In his lecture "What Is a Nation?" (1882), Ernest Renan called the existence of 
 
 ---
 
-# VII. THE INSTITUTIONALIZATION OF COLLECTIVE SUBJECTHOOD
+# VII. The institutionalization of collective subjecthood
 
 ## 22. From belonging to the capacity to act
 
@@ -523,7 +523,7 @@ It follows that the institutional architecture of a voluntarily forming communit
 
 ---
 
-# VIII. COLLECTIVE ORDER WITHOUT COERCION
+# VIII. Collective order without coercion
 
 ## 26. Coercion and normative order
 
@@ -586,7 +586,7 @@ A community that deprives its participants of the ability to express their will 
 
 ---
 
-# IX. A DYNAMIC MODEL OF HOW A PEOPLE COMES INTO BEING
+# IX. A dynamic model of how a people comes into being
 
 ## 29. From static features to a process
 
@@ -704,7 +704,7 @@ It makes it possible to establish which elements have already formed, which are 
 
 ---
 
-# X. OBSERVABILITY AND PROVABILITY OF COLLECTIVE BECOMING
+# X. Observability and provability of collective becoming
 
 ## 35. From historical reconstruction to direct observation
 
@@ -815,7 +815,7 @@ These conclusions do not follow from one another automatically.
 
 ---
 
-# XI. FROM SOCIAL COMMUNITY TO LEGAL CLASSIFICATION
+# XI. From social community to legal classification
 
 ## 40. Five questions that must not be conflated
 
@@ -894,7 +894,7 @@ These objections must not be disposed of by theoretical assumptions. They call f
 
 ---
 
-# XII. HISTORICAL CASES AND THE LIMITS OF ANALOGY
+# XII. Historical cases and the limits of analogy
 
 ## 44. Tuvalu: preserving an existing subject
 
@@ -943,7 +943,7 @@ A theory of voluntary constitution must be built not on a selection of favourabl
 
 ---
 
-# XIII. CONDITIONS AND LIMITS OF THE PROPOSED THEORY
+# XIII. Conditions and limits of the proposed theory
 
 ## 48. Voluntary constitution is one of the ways a people comes into being
 
@@ -999,7 +999,7 @@ This boundary is fundamental to the scholarly integrity of the proposed theory.
 
 ---
 
-# XIV. WHAT THE THEORY MEANS FOR THE STUDY OF NEW FORMS OF COLLECTIVITY
+# XIV. What the theory means for the study of new forms of collectivity
 
 ## 53. A new way of putting the question
 
@@ -1053,7 +1053,7 @@ Its legitimacy must rest on voluntariness, real participation, verifiable proced
 
 ---
 
-# XV. OPEN QUESTIONS FOR FURTHER STUDY
+# XV. Open questions for further study
 
 The proposed model does not close the problem of the voluntary coming into being of a people. On the contrary, it makes it possible to define more precisely the questions that call for further scholarly and legal work.
 
@@ -1085,7 +1085,7 @@ These questions have no single ready answer. Posing them is itself a distinct pa
 
 ---
 
-# XVI. CONCLUSION
+# XVI. Conclusion
 
 A people has traditionally been regarded mainly as a historically formed community whose existence is confirmed by descent, territory, language, culture, shared memory, and other features formed over a long time.
 

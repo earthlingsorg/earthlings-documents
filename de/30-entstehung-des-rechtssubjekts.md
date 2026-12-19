@@ -36,7 +36,7 @@ Die vorgeschlagene Theorie erhebt nicht den Anspruch, eine allgemeingültige rec
 
 ---
 
-# I. DIE PROBLEMSTELLUNG
+# I. Die Problemstellung
 
 ## 1. Das Bestehen ist beschrieben. Das Werden verlangt eine Erklärung
 
@@ -94,7 +94,7 @@ Der Bedarf an einer solchen Untersuchung wurde schon früher benannt. Die UNESCO
 
 ---
 
-# II. DAS VOLK ALS KOLLEKTIVES SUBJEKT
+# II. Das Volk als kollektives Subjekt
 
 ## 4. Eine Gesamtheit von Menschen und eine menschliche Gemeinschaft
 
@@ -164,7 +164,7 @@ Diese Unterscheidung ist theoretisch und keine fertige rechtliche Klassifikation
 
 ---
 
-# III. KOLLEKTIVE IDENTITÄT
+# III. Kollektive Identität
 
 ## 7. Identität als Grundlage einer Gemeinschaft
 
@@ -229,7 +229,7 @@ Deshalb ist kollektive Identität zugleich als Grundlage der Konstituierung und 
 
 ---
 
-# IV. SUBJEKTIVE UND OBJEKTIVE MERKMALE EINES VOLKES
+# IV. Subjektive und objektive Merkmale eines Volkes
 
 ## 10. Zwei Dimensionen des Bestehens eines Volkes
 
@@ -305,7 +305,7 @@ In einer konkreten rechtlichen Bewertung bestimmen jedoch die anwendbare Norm, d
 
 ---
 
-# V. DAS GEBIET UND DIE HISTORISCHEN BEDINGUNGEN DER BILDUNG VON VÖLKERN
+# V. Das Gebiet und die historischen Bedingungen der Bildung von Völkern
 
 ## 14. Das Gebiet als historischer Faktor
 
@@ -373,7 +373,7 @@ Folglich muss die Frage, ob eine nichtterritoriale Gemeinschaft im Sinne einer b
 
 ---
 
-# VI. DIE FREIWILLIGE KONSTITUIERUNG
+# VI. Die freiwillige Konstituierung
 
 ## 18. Von der Wahl des Einzelnen zur gemeinsamen Zugehörigkeit
 
@@ -447,7 +447,7 @@ Ernest Renan nannte in seinem Vortrag „Was ist eine Nation?“ (1882) das Dase
 
 ---
 
-# VII. DIE INSTITUTIONALISIERUNG KOLLEKTIVER SUBJEKTSTELLUNG
+# VII. Die Institutionalisierung kollektiver Subjektstellung
 
 ## 22. Von der Zugehörigkeit zur Fähigkeit zu handeln
 
@@ -523,7 +523,7 @@ Folglich kann die institutionelle Architektur einer sich freiwillig bildenden Ge
 
 ---
 
-# VIII. KOLLEKTIVE ORDNUNG OHNE ZWANG
+# VIII. Kollektive Ordnung ohne Zwang
 
 ## 26. Zwang und normative Ordnung
 
@@ -586,7 +586,7 @@ Eine Gemeinschaft, die ihren Teilnehmern die Möglichkeit nimmt, ihren Willen fr
 
 ---
 
-# IX. EIN DYNAMISCHES MODELL DES WERDENS EINES VOLKES
+# IX. Ein dynamisches Modell des Werdens eines Volkes
 
 ## 29. Von statischen Merkmalen zum Prozess
 
@@ -704,7 +704,7 @@ Es erlaubt festzustellen, welche Elemente bereits gebildet sind, welche noch feh
 
 ---
 
-# X. BEOBACHTBARKEIT UND BEWEISBARKEIT KOLLEKTIVEN WERDENS
+# X. Beobachtbarkeit und Beweisbarkeit kollektiven Werdens
 
 ## 35. Von der historischen Rekonstruktion zur unmittelbaren Beobachtung
 
@@ -815,7 +815,7 @@ Keiner dieser Schlüsse ergibt sich automatisch aus einem anderen.
 
 ---
 
-# XI. VON DER SOZIALEN GEMEINSCHAFT ZUR RECHTLICHEN EINORDNUNG
+# XI. Von der sozialen Gemeinschaft zur rechtlichen Einordnung
 
 ## 40. Fünf Fragen, die nicht vermengt werden dürfen
 
@@ -894,7 +894,7 @@ Diese Einwände dürfen nicht durch theoretische Annahmen beiseitegeschoben werd
 
 ---
 
-# XII. HISTORISCHE FÄLLE UND DIE GRENZEN VON ANALOGIEN
+# XII. Historische Fälle und die Grenzen von Analogien
 
 ## 44. Tuvalu: der Fortbestand eines bestehenden Subjekts
 
@@ -943,7 +943,7 @@ Eine Theorie der freiwilligen Konstituierung muss statt auf einer Auswahl günst
 
 ---
 
-# XIII. BEDINGUNGEN UND GRENZEN DER VORGESCHLAGENEN THEORIE
+# XIII. Bedingungen und Grenzen der vorgeschlagenen Theorie
 
 ## 48. Die freiwillige Konstituierung ist einer der Wege, auf denen ein Volk entsteht
 
@@ -999,7 +999,7 @@ Diese Grenze ist grundlegend für die wissenschaftliche Redlichkeit der vorgesch
 
 ---
 
-# XIV. DIE BEDEUTUNG DER THEORIE FÜR DIE UNTERSUCHUNG NEUER FORMEN VON KOLLEKTIVITÄT
+# XIV. Die Bedeutung der Theorie für die Untersuchung neuer Formen von Kollektivität
 
 ## 53. Eine neue Fragestellung
 
@@ -1053,7 +1053,7 @@ Ihre Legitimität muss auf Freiwilligkeit beruhen, auf wirklicher Teilnahme, üb
 
 ---
 
-# XV. OFFENE FRAGEN FÜR DIE WEITERE UNTERSUCHUNG
+# XV. Offene Fragen für die weitere Untersuchung
 
 Das vorgeschlagene Modell schließt das Problem des freiwilligen Entstehens eines Volkes nicht ab. Im Gegenteil, es erlaubt, die Fragen genauer zu bestimmen, die weiterer wissenschaftlicher und rechtlicher Ausarbeitung bedürfen.
 
@@ -1085,7 +1085,7 @@ Diese Fragen haben keine einheitliche fertige Antwort. Sie zu stellen ist ein ei
 
 ---
 
-# XVI. SCHLUSS
+# XVI. Schluss
 
 Das Volk wurde herkömmlich überwiegend als historisch gewachsene Gemeinschaft betrachtet, deren Bestehen durch Herkunft, Gebiet, Sprache, Kultur, gemeinsames Gedächtnis und andere Merkmale bestätigt wird, die sich über lange Zeit herausgebildet haben.
 

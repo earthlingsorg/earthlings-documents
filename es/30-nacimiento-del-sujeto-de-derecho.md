@@ -36,7 +36,7 @@ La teoría propuesta no pretende establecer una definición jurídica universal 
 
 ---
 
-# I. PLANTEAMIENTO DEL PROBLEMA
+# I. Planteamiento del problema
 
 ## 1. La existencia está descrita. El devenir exige una explicación
 
@@ -94,7 +94,7 @@ La necesidad de un estudio así ya se había señalado. La reunión de expertos 
 
 ---
 
-# II. EL PUEBLO COMO SUJETO COLECTIVO
+# II. El pueblo como sujeto colectivo
 
 ## 4. Un conjunto de personas y una comunidad humana
 
@@ -164,7 +164,7 @@ Esta distinción es teórica y no una clasificación jurídica acabada. En un ca
 
 ---
 
-# III. LA IDENTIDAD COLECTIVA
+# III. La identidad colectiva
 
 ## 7. La identidad como fundamento de una comunidad
 
@@ -229,7 +229,7 @@ Por eso la identidad colectiva debe considerarse a la vez fundamento de la const
 
 ---
 
-# IV. RASGOS SUBJETIVOS Y OBJETIVOS DEL PUEBLO
+# IV. Rasgos subjetivos y objetivos del pueblo
 
 ## 10. Dos dimensiones de la existencia de un pueblo
 
@@ -305,7 +305,7 @@ Pero en una valoración jurídica concreta, el peso de cada rasgo lo determinan 
 
 ---
 
-# V. EL TERRITORIO Y LAS CONDICIONES HISTÓRICAS DE FORMACIÓN DE LOS PUEBLOS
+# V. El territorio y las condiciones históricas de formación de los pueblos
 
 ## 14. El territorio como factor histórico
 
@@ -373,7 +373,7 @@ Por consiguiente, la cuestión de si una comunidad no territorial puede califica
 
 ---
 
-# VI. LA CONSTITUCIÓN VOLUNTARIA
+# VI. La constitución voluntaria
 
 ## 18. De la elección individual a la pertenencia común
 
@@ -447,7 +447,7 @@ Ernest Renan, en su conferencia «¿Qué es una nación?» (1882), llamó a la e
 
 ---
 
-# VII. LA INSTITUCIONALIZACIÓN DE LA CONDICIÓN DE SUJETO COLECTIVO
+# VII. La institucionalización de la condición de sujeto colectivo
 
 ## 22. De la pertenencia a la capacidad de actuar
 
@@ -523,7 +523,7 @@ Por consiguiente, la arquitectura institucional de una comunidad que se forma vo
 
 ---
 
-# VIII. UN ORDEN COLECTIVO SIN COACCIÓN
+# VIII. Un orden colectivo sin coacción
 
 ## 26. La coacción y el orden normativo
 
@@ -586,7 +586,7 @@ Una comunidad que priva a los participantes de la posibilidad de expresar librem
 
 ---
 
-# IX. UN MODELO DINÁMICO DE LA FORMACIÓN DE UN PUEBLO
+# IX. Un modelo dinámico de la formación de un pueblo
 
 ## 29. De los rasgos estáticos al proceso
 
@@ -704,7 +704,7 @@ Permite establecer qué elementos ya se han formado, cuáles faltan todavía y q
 
 ---
 
-# X. OBSERVABILIDAD Y DEMOSTRABILIDAD DE LA FORMACIÓN COLECTIVA
+# X. Observabilidad y demostrabilidad de la formación colectiva
 
 ## 35. De la reconstrucción histórica a la observación directa
 
@@ -815,7 +815,7 @@ Estas conclusiones no se siguen automáticamente unas de otras.
 
 ---
 
-# XI. DE LA COMUNIDAD SOCIAL A LA CALIFICACIÓN JURÍDICA
+# XI. De la comunidad social a la calificación jurídica
 
 ## 40. Cinco preguntas que no deben confundirse
 
@@ -894,7 +894,7 @@ Estas objeciones no deben eliminarse mediante suposiciones teóricas. Requieren 
 
 ---
 
-# XII. CASOS HISTÓRICOS Y LÍMITES DE LAS ANALOGÍAS
+# XII. Casos históricos y límites de las analogías
 
 ## 44. Tuvalu: la conservación de un sujeto existente
 
@@ -943,7 +943,7 @@ Una teoría de la constitución voluntaria debe construirse no sobre una selecci
 
 ---
 
-# XIII. CONDICIONES Y LÍMITES DE LA TEORÍA PROPUESTA
+# XIII. Condiciones y límites de la teoría propuesta
 
 ## 48. La constitución voluntaria es una de las vías por las que se forma un pueblo
 
@@ -999,7 +999,7 @@ Este límite es fundamental para la honestidad científica de la teoría propues
 
 ---
 
-# XIV. EL VALOR DE LA TEORÍA PARA EL ESTUDIO DE NUEVAS FORMAS DE COLECTIVIDAD
+# XIV. El valor de la teoría para el estudio de nuevas formas de colectividad
 
 ## 53. Un nuevo planteamiento de la cuestión
 
@@ -1053,7 +1053,7 @@ Su legitimidad debe basarse en la voluntariedad, la participación real, procedi
 
 ---
 
-# XV. CUESTIONES ABIERTAS PARA SEGUIR ESTUDIANDO
+# XV. Cuestiones abiertas para seguir estudiando
 
 El modelo propuesto no cierra el problema del nacimiento voluntario de un pueblo. Al contrario, permite determinar con más precisión las cuestiones que requieren una elaboración científica y jurídica ulterior.
 
@@ -1085,7 +1085,7 @@ Estas preguntas no tienen una única respuesta ya hecha. Plantearlas es una part
 
 ---
 
-# XVI. CONCLUSIÓN
+# XVI. Conclusión
 
 Tradicionalmente, el pueblo se ha considerado sobre todo como una comunidad formada históricamente, cuya existencia confirman el origen, el territorio, la lengua, la cultura, la memoria común y otros rasgos formados a lo largo de mucho tiempo.
 
