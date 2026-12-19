@@ -125,7 +125,7 @@
 
 ### 2.5. Исследовательская часть
 
-Корпус включает два текста, которые не устанавливают правил. ["Как возникает субъект права"](https://earth-lings.org/documents/ru/ru30-subekt-prava.html) ставит вопрос к самому международному праву: почему, располагая развитыми доктринами существования коллективных субъектов, оно почти не разрабатывало вопрос об их добровольном возникновении. ["Общий дом как операционная система"](https://earth-lings.org/documents/ru/ru31-rabochaya-povestka.html) - одна из возможных моделей мироустройства, разобранная со всеми слабыми местами и завершённая восемью открытыми задачами для совместной работы; проект в ней - не автор и не носитель модели, а среда, где подобные модели можно испытывать в малом.
+Корпус включает два текста, которые не устанавливают правил. ["Как возникает народ"](https://earth-lings.org/documents/ru/ru30-subekt-prava.html) предлагает теорию добровольного становления народа: как из выбора отдельных людей складываются коллективная идентичность, общая воля и институты и почему ни одна из этих ступеней сама по себе не делает общность народом в смысле международного права. ["Общий дом как операционная система"](https://earth-lings.org/documents/ru/ru31-rabochaya-povestka.html) - одна из возможных моделей мироустройства, разобранная со всеми слабыми местами и завершённая восемью открытыми задачами для совместной работы; проект в ней - не автор и не носитель модели, а среда, где подобные модели можно испытывать в малом.
 
 ---
 
@@ -423,7 +423,7 @@ team@earth-lings.org · earth-lings.org
 | Пороги, процедуры, меры, измерение | [Устав](https://earth-lings.org/documents/ru/ru05-ustav.html), статьи 1-8-тер, 12-бис, 17-22-бис, 36-39 |
 | Учредительный период | [Учредительный период](https://earth-lings.org/documents/ru/ru20-uchreditelnyj-period.html) |
 | Состояние инфраструктуры | [Где мы сейчас](https://earth-lings.org/documents/ru/ru32-gde-my-sejchas.html) |
-| Правовая позиция | [Правовое обоснование](https://earth-lings.org/documents/ru/ru04-pravovoe-obosnovanie.html), [Возражения и ответы](https://earth-lings.org/documents/ru/ru26-pravovye-vozrazheniya.html), [Как возникает субъект права](https://earth-lings.org/documents/ru/ru30-subekt-prava.html) |
+| Правовая позиция | [Правовое обоснование](https://earth-lings.org/documents/ru/ru04-pravovoe-obosnovanie.html), [Возражения и ответы](https://earth-lings.org/documents/ru/ru26-pravovye-vozrazheniya.html), [Как возникает народ](https://earth-lings.org/documents/ru/ru30-subekt-prava.html) |
 | Гражданский голос | [Гражданский голос](https://earth-lings.org/documents/ru/ru02-grazhdanskij-golos.html) и приложения [2a](https://earth-lings.org/documents/ru/ru02a-slomannyj-schet.html), [2b](https://earth-lings.org/documents/ru/ru02b-vliyanie-bez-polnomochij.html), [2c](https://earth-lings.org/documents/ru/ru02c-pribor-i-narod.html) |
 | Данные | [Политика биометрической верификации](https://earth-lings.org/documents/ru/ru16-biometricheskaya-verifikaciya.html), [Политика конфиденциальности](https://earth-lings.org/documents/ru/ru28-politika-konfidencialnosti.html) |
 | Экономика | [Казначейство](https://earth-lings.org/documents/ru/ru09-kaznachejstvo.html), [Earthlings Coin](https://earth-lings.org/documents/ru/ru10-earthlings-coin.html), [Соты](https://earth-lings.org/documents/ru/ru08-soty.html) |

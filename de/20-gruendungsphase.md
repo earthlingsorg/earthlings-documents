@@ -68,7 +68,7 @@ Diese Dokumente werden nicht durch Abstimmung angenommen: Sie beschreiben Mechan
 
 ### Die Dokumente für die Außenwelt und die Nachschlagedokumente
 
-Die Datenschutzerklärung, die Nutzungsbedingungen, die Politik der biometrischen Prüfung, die rechtlichen Hinweise - sowie „Die Bürgerstimme“, die Rechtsgrundlage, die Einwände und Antworten, „Wie ein Rechtssubjekt entsteht“, die häufigen Fragen, „Über uns“, die Arbeitsagenda, „Wo wir jetzt stehen“.
+Die Datenschutzerklärung, die Nutzungsbedingungen, die Politik der biometrischen Prüfung, die rechtlichen Hinweise - sowie „Die Bürgerstimme“, die Rechtsgrundlage, die Einwände und Antworten, „Wie ein Volk entsteht“, die häufigen Fragen, „Über uns“, die Arbeitsagenda, „Wo wir jetzt stehen“.
 
 Vorschläge zu ihnen werden angenommen und mit einer Antwort veröffentlicht wie zu allen übrigen. Doch bei den ersten vier gibt es eine Besonderheit, und wir benennen sie unmittelbar: Sie sind nicht nach innen an das Volk gerichtet, sondern an Menschen, Gesetze und Aufsichtsstellen, und ein Teil ihres Inhalts ist vom Recht über personenbezogene Daten vorgeschrieben. Ein solcher Inhalt lässt sich durch Abstimmung nicht ändern - ändern lässt sich das, was unserem Ermessen überlassen ist.
 

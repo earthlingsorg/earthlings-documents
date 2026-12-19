@@ -50,6 +50,12 @@ Additive self-determination rests on four properties of the scheme. Belonging in
 
 A person keeps their citizenship, their tax obligations, and the jurisdiction to which they are subject - belonging to Earthlings is only an addition.
 
+### Under Article 1 of the Covenants, a people freely disposes of its natural wealth. What resources are you claiming?
+
+None. Paragraph 2 of common Article 1 of the Covenants speaks of natural wealth and resources, and these are located either on the territory or under the jurisdiction of States, or in areas beyond the limits of national jurisdiction whose regime is established by treaties between States (the high seas, the seabed Area). The Declaration gives the Earthlings people neither territory nor jurisdiction and rules out claims to them (Article 7). The Earthlings people has nothing to dispose of, and it cannot lay claim to the resources of the states in which its participants live.
+
+The Declaration calls the atmosphere, the world ocean, the climate and other conditions for the existence of life a common value of all people now living and of those who come after us, and it states expressly that they belong to no one in particular (Article 3). A claim by the people to dispose of them would contradict that Article. The decisions of the people relate to earthlings only (Article 5) and have no authority over the resources of states.
+
 ---
 
 # II. The design of the people
@@ -65,6 +71,16 @@ The first real consequence of the category is already at work: it determines wha
 The second consequence concerns the source of existence: an association is a creature of a legal order and is ended by an act of that order (winding up, prohibition); a people is a fact, derived from no national legal act and therefore not terminable by one. For a community whose participants live in dozens of jurisdictions this is an architecture of survival, and the model of replaceable legal entities acting as bearers follows from it directly.
 
 At the same time, Earthlings uses the instruments of an NGO without any contradiction: the people is the bearer of the mandate, legal entities are procedural bearers. This is how peoples take part in international life everywhere: the Saami Council holds status with ECOSOC as a non-governmental organization, and no one considers the Sami people a non-governmental organization. Using a door does not redefine who walks through it.
+
+### You are a people because you exercise self-determination, and you have that right because you are a people. That is a circular argument.
+
+The argument would be circular if the founding rested on the right of peoples. It does not rest on it.
+
+The constituent act is performed by individuals, and its basis is freedom of association, a right of every person (Declaration, Article 7(1)). That right belongs to individuals before there is any people. The lawfulness of the founding therefore does not depend on whether the community that emerges is recognized as a people, and the Declaration says so expressly (Article 7).
+
+The right of peoples to self-determination under common Article 1 of the Covenants comes as a second step and concerns the result: in the Declaration's words, associating freely, individuals constitute themselves as a people and, as a people, exercise the right that belongs to peoples (Article 7). Whether that right applies to a voluntarily founded non-territorial people has not been settled by international law, and we acknowledge this (Legal Basis, "The legal position in four propositions", the fourth proposition).
+
+The word "self-determination" in Article 2 of the Declaration ("form of collective self-determination") is broader: individuals themselves determine their belonging and the structure of their community. They are entitled to do this today, by virtue of freedom of association. A claim to the right under Article 1 of the Covenants is a separate question, and it will be settled by accumulated practice, not by a self-designation.
 
 ### This is yet another DAO. There have been projects like it before, and they all slid into plutocracy.
 

@@ -68,7 +68,7 @@ Estos documentos no se adoptan por votación: describen mecanismos, y los mecani
 
 ### Los documentos hacia el exterior y de consulta
 
-La política de privacidad, las condiciones de uso, la política de verificación biométrica y el aviso legal, así como «La voz ciudadana», la base jurídica, las objeciones jurídicas y sus respuestas, «Cómo nace un sujeto de derecho», las preguntas frecuentes, «Quiénes somos», la agenda de trabajo y «Dónde estamos ahora».
+La política de privacidad, las condiciones de uso, la política de verificación biométrica y el aviso legal, así como «La voz ciudadana», la base jurídica, las objeciones jurídicas y sus respuestas, «Cómo nace un pueblo», las preguntas frecuentes, «Quiénes somos», la agenda de trabajo y «Dónde estamos ahora».
 
 Las propuestas a ellos se aceptan y se publican con respuesta igual que a todos los demás. Pero los cuatro primeros tienen una particularidad, y la decimos de manera expresa: no se dirigen hacia dentro del pueblo, sino a personas, leyes y autoridades de control, y parte de su contenido lo prescribe la legislación de protección de datos personales. Ese contenido no se puede cambiar por votación; se puede cambiar lo que queda a nuestro criterio.
 

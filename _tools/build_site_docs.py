@@ -683,11 +683,17 @@ OVERRIDES = {
                        'запись и природа самого соглашения. Написано не корпорацией '
                        'для защиты корпорации.',
     },
+    # Документ 30 переписан и переименован 2026-12-18: из тезисов о пробеле
+    # он стал теорией добровольного становления народа. Адрес прежний.
     '30': {
-        'description': 'Как возникает субъект права: тезисы о добровольном '
-                       'конституировании народа. Вопрос не об Earthlings, а о '
-                       'международном праве - чего оно ещё не разработало и почему '
-                       'этот пробел не делает народ неправомерным.',
+        'title': u'Как возникает народ | Народ Earthlings',
+        'og_title': u'Как возникает народ | Народ Earthlings',
+        'description': u'Как возникает народ: теория добровольного конституирования '
+                       u'коллективного субъекта. Как из личного выбора складываются '
+                       u'идентичность, общая воля и институты и чем становление '
+                       u'общности отличается от её правовой квалификации.',
+        'og_description': u'Теория добровольного становления народа: от личного выбора '
+                          u'до коллективного субъекта.',
     },
     '31': {
         'description': 'Общий дом как операционная система. Рабочая повестка: разбор нынешнего мироустройства как старой '
@@ -774,10 +780,10 @@ OVERRIDES_EN = {
     '28': {'description': _OFFICIAL % 'Privacy Policy of the Earthlings People'},
     '29': {'description': _OFFICIAL % 'Terms of Use of the Earthlings People'},
     '30': {'description':
-           'Theses of the Earthlings people: why international law developed doctrines on '
-           'the existence of collective subjects but scarcely worked out their voluntary '
-           'constitution - and why that gap does not make the emergence of a people '
-           'unlawful.'},
+           'How a people comes into being: a theory of the voluntary constitution of a '
+           'collective subject. How identity, a common will, and institutions grow out of '
+           'personal choice, and how the becoming of a community differs from its legal '
+           'classification.'},
     '31': {'description':
            'The Common Home as an Operating System. The working agenda of the Earthlings people: a specialist examination of one '
            'possible model of a future world order through the metaphor of an operating '
@@ -867,10 +873,10 @@ OVERRIDES_DE = {
     '28': {'description': _OFFICIAL_DE % 'Die Datenschutzerklärung des Volkes der Earthlings'},
     '29': {'description': _OFFICIAL_DE % 'Die Nutzungsbedingungen des Volkes der Earthlings'},
     '30': {'description':
-           'Thesen des Volkes der Earthlings: warum das Völkerrecht Lehren über das Bestehen '
-           'kollektiver Träger entwickelt, ihre freiwillige Konstituierung aber kaum '
-           'ausgearbeitet hat - und warum diese Lücke die Entstehung eines Volkes nicht '
-           'rechtswidrig macht.'},
+           'Wie ein Volk entsteht: eine Theorie der freiwilligen Konstituierung eines '
+           'kollektiven Subjekts. Wie aus persönlicher Wahl Identität, gemeinsamer Wille und '
+           'Institutionen erwachsen und wie sich das Werden einer Gemeinschaft von ihrer '
+           'rechtlichen Einordnung unterscheidet.'},
     '31': {'description':
            'Das gemeinsame Haus als Betriebssystem. Die Arbeitsagenda des Volkes der Earthlings: eine fachliche Zerlegung eines '
            'möglichen Modells künftiger Weltordnung durch die Metapher eines '
@@ -957,10 +963,10 @@ OVERRIDES_FR = {
     '28': {'description': _OFFICIAL_FR % 'La politique de confidentialité du peuple des Earthlings'},
     '29': {'description': _OFFICIAL_FR % "Les conditions d'utilisation du peuple des Earthlings"},
     '30': {'description':
-           'Thèses du peuple des Earthlings: pourquoi le droit international a développé des '
-           'doctrines sur l\'existence des sujets collectifs mais n\'a presque pas élaboré '
-           'leur constitution volontaire - et pourquoi cette lacune ne rend pas illicite la '
-           'naissance d\'un peuple.'},
+           'Comment naît un peuple: une théorie de la constitution volontaire d\'un sujet '
+           'collectif. Comment l\'identité, la volonté commune et les institutions naissent '
+           'du choix personnel, et en quoi la genèse d\'une communauté se distingue de sa '
+           'qualification juridique.'},
     '31': {'description':
            'La maison commune comme système d\'exploitation. L\'agenda de travail du peuple des Earthlings: une analyse spécialisée d\'un '
            'modèle possible de l\'ordre mondial à venir, par la métaphore d\'un système '
@@ -1046,10 +1052,10 @@ OVERRIDES_ES = {
     '28': {'description': _OFFICIAL_ES % 'La política de privacidad del pueblo Earthlings'},
     '29': {'description': _OFFICIAL_ES % 'Las condiciones de uso del pueblo Earthlings'},
     '30': {'description':
-           'Tesis del pueblo Earthlings: por qué el derecho internacional ha desarrollado '
-           'doctrinas sobre la existencia de sujetos colectivos pero apenas ha elaborado su '
-           'constitución voluntaria, y por qué esa laguna no hace ilícito el nacimiento de '
-           'un pueblo.'},
+           'Cómo nace un pueblo: una teoría de la constitución voluntaria de un sujeto '
+           'colectivo. Cómo la identidad, la voluntad común y las instituciones surgen de la '
+           'elección personal, y en qué se distingue la formación de una comunidad de su '
+           'calificación jurídica.'},
     '31': {'description':
            'La casa común como sistema operativo. La agenda de trabajo del pueblo Earthlings: un análisis especializado de un '
            'modelo posible del orden mundial venidero, mediante la metáfora de un sistema '
@@ -1138,10 +1144,10 @@ OVERRIDES_KA = {
     '28': {'description': _OFFICIAL_KA % 'Earthlings-ის ხალხის კონფიდენციალურობის პოლიტიკა'},
     '29': {'description': _OFFICIAL_KA % 'Earthlings-ის ხალხის მომხმარებლის შეთანხმება'},
     '30': {'description':
-           'Earthlings-ის ხალხის თეზისები: რატომ შეიმუშავა საერთაშორისო სამართალმა '
-           'დოქტრინები კოლექტიური სუბიექტების არსებობაზე, მაგრამ თითქმის არ შეიმუშავა '
-           'მათი ნებაყოფლობითი დაფუძნება, და რატომ არ ხდის ეს ხარვეზი ხალხის '
-           'წარმოშობას მართლსაწინააღმდეგოდ.'},
+           'როგორ წარმოიშობა ხალხი: კოლექტიური სუბიექტის ნებაყოფლობითი კონსტიტუირების '
+           'თეორია. როგორ ყალიბდება პირადი არჩევანიდან იდენტობა, საერთო ნება და '
+           'ინსტიტუტები და რით განსხვავდება ერთობის ჩამოყალიბება მისი სამართლებრივი '
+           'კვალიფიკაციისგან.'},
     '31': {'description':
            'საერთო სახლი, როგორც ოპერაციული სისტემა. Earthlings-ის ხალხის სამუშაო დღის წესრიგი: მომავალი მსოფლიო წესრიგის '
            'ერთ-ერთი შესაძლო მოდელის ვიწროსპეციალური გარჩევა ოპერაციული სისტემის '
@@ -1214,9 +1220,9 @@ OVERRIDES_ZH = {
     '28': {'description': _OFFICIAL_ZH % '隐私政策'},
     '29': {'description': _OFFICIAL_ZH % '使用条款'},
     '30': {'description':
-           '法律主体如何产生：从实践到规范的路径，以及为什么人类这一层级'
-           '至今没有形式。',
-           'og_description': '法律主体如何产生，以及人类这一层级为什么没有形式。'},
+           '人民如何产生：集体主体自愿建构的理论。认同、共同意志和机构如何从个人的选择中形成，'
+           '以及共同体的生成与它的法律定性有何区别。',
+           'og_description': '人民自愿生成的理论：从个人的选择到集体主体。'},
     '31': {'description': _OFFICIAL_ZH % '作为操作系统的共同家园'},
     '32': {'description':
            '我们现在在哪里：已经做成的、尚未做成的，以及现在还只能靠我们的话'
@@ -1304,9 +1310,9 @@ OVERRIDES_AR = {
     '28': {'description': _OFFICIAL_AR % 'سياسة الخصوصية لشعب Earthlings'},
     '29': {'description': _OFFICIAL_AR % 'اتفاقية الاستخدام الخاصة بشعب Earthlings'},
     '30': {'description':
-           'أطروحات شعب Earthlings: لماذا طور القانون الدولي فقه وجود الأشخاص '
-           'الجماعيين ولم يعالج تقريبا نشوءهم الطوعي - ولماذا لا يجعل هذا الفراغ نشوء '
-           'الشعب غير مشروع.'},
+           'كيف ينشأ شعب: نظرية في التكوين الطوعي لفاعل جماعي. كيف تتشكّل من '
+           'الاختيار الشخصي الهوية والإرادة المشتركة والمؤسسات، وبمَ يختلف تكوّن '
+           'الجماعة عن توصيفها القانوني.'},
     '31': {'description':
            'البيت المشترك بوصفه نظام تشغيل. جدول أعمال شعب Earthlings: تحليل تخصصي لنموذج ممكن من نماذج النظام العالمي '
            'المقبل، باستعارة نظام التشغيل. تكملة للدول لا إلغاء لها.'},
@@ -1410,9 +1416,9 @@ OVERRIDES_HI = {
     '28': {'description': _OFFICIAL_HI % 'Earthlings जन की गोपनीयता नीति'},
     '29': {'description': _OFFICIAL_HI % 'Earthlings जन की उपयोग शर्तें'},
     '30': {'description':
-           'Earthlings जन के प्रतिपादन: अंतरराष्ट्रीय विधि ने सामूहिक व्यक्तियों '
-           'के अस्तित्व का सिद्धांत क्यों विकसित किया, पर उनके स्वैच्छिक उद्भव '
-           'का लगभग नहीं - और यह रिक्ति जन के उद्भव को अवैध क्यों नहीं बनाती।'},
+           'कोई जन कैसे उत्पन्न होता है: एक सामूहिक कर्ता के स्वैच्छिक गठन का '
+           'सिद्धांत। व्यक्तिगत चुनाव से पहचान, सामूहिक इच्छा और संस्थाएँ कैसे बनती '
+           'हैं, और किसी समुदाय का उद्भव उसके विधिक अभिलक्षण से कैसे भिन्न है।'},
     '31': {'description':
            'प्रचालन तंत्र के रूप में साझा घर। Earthlings जन की कार्य-सूची: आने वाली विश्व-व्यवस्था के एक संभव '
            'प्रतिरूप का विशेषज्ञ विश्लेषण, प्रचालन तंत्र के रूपक के सहारे। '

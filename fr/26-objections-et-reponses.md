@@ -50,6 +50,12 @@ L'autodétermination additive tient à quatre propriétés de la construction. L
 
 La personne garde sa nationalité, ses impôts et ses juges: l'appartenance aux Earthlings ne fait que s'ajouter.
 
+### Selon l'article premier des Pactes, un peuple peut disposer librement de ses richesses naturelles. À quelles ressources prétendez-vous?
+
+Aucune. Le paragraphe 2 de l'article premier commun aux Pactes parle des richesses et des ressources naturelles, et celles-ci se trouvent soit sur le territoire ou sous la juridiction des États, soit dans des espaces situés au-delà des limites de la juridiction nationale, dont le régime est fixé par des traités entre États (la haute mer, la Zone des fonds marins). La Déclaration ne donne au peuple des Earthlings ni territoire ni juridiction et exclut toute prétention à ceux-ci (article 7). Il n'a rien dont il puisse disposer, et il ne peut prétendre aux ressources des États où vivent ses participants.
+
+La Déclaration qualifie l'atmosphère, les océans, le climat et les autres conditions d'existence de la vie de valeur commune pour toutes les personnes vivantes et pour celles qui viendront après nous, et elle dit expressément qu'ils n'appartiennent à personne en particulier (article 3). Une prétention du peuple à en disposer contredirait cet article. Les décisions du peuple ne concernent que les earthlings (article 5) et ne donnent aucun pouvoir sur les ressources des États.
+
 ---
 
 # II. L'agencement du peuple
@@ -65,6 +71,16 @@ La première conséquence réelle de la catégorie joue dès maintenant: elle d�
 La seconde conséquence tient à la source de l'existence: une association est une création de l'ordre juridique et prend fin par un acte de celui-ci (dissolution, interdiction); un peuple est un fait, qui ne dérive d'aucun acte juridique national et que, dès lors, aucun ne peut faire cesser. Pour une communauté dont les participants vivent dans des dizaines d'ordres juridiques, c'est une architecture de survie, et le modèle des personnes morales-supports interchangeables en est la conséquence directe.
 
 Les Earthlings usent d'ailleurs des outils des ONG sans la moindre contradiction: le peuple est le titulaire de la mission, les personnes morales en sont les supports procéduraux. C'est ainsi que se fait partout la participation des peuples à la vie internationale: le Conseil saami détient un statut consultatif auprès de l'ECOSOC en tant qu'organisation non gouvernementale, et personne ne tient le peuple saami pour une organisation non gouvernementale. Emprunter une porte ne redéfinit pas celui qui entre.
+
+### Vous êtes un peuple parce que vous exercez l'autodétermination, et vous avez ce droit parce que vous êtes un peuple. C'est un cercle logique.
+
+Il y aurait cercle si la constitution s'appuyait sur le droit des peuples. Elle ne s'y appuie pas.
+
+L'acte constitutif est accompli par des personnes, et son fondement est la liberté d'association, droit de toute personne (Déclaration, article 7, paragraphe 1). Ce droit appartient aux personnes avant qu'existe le moindre peuple. C'est pourquoi la licéité de la constitution ne dépend pas de la reconnaissance ou non comme peuple de la communauté qui en est née, et la Déclaration le dit expressément (article 7).
+
+Le droit des peuples à disposer d'eux-mêmes selon l'article premier commun aux Pactes vient dans un second temps et se rapporte au résultat: selon la formule de la Déclaration, en s'associant librement, des personnes se constituent en un peuple - et c'est alors comme peuple qu'elles exercent le droit des peuples à disposer d'eux-mêmes (article 7). Le droit international n'a pas tranché la question de savoir si ce droit s'applique à un peuple non territorial constitué volontairement, et nous l'admettons (Base juridique, « La position juridique en quatre affirmations », quatrième affirmation).
+
+Le mot « autodétermination » à l'article 2 de la Déclaration (« forme volontaire, non violente et non territoriale d'autodétermination collective ») est plus large: les personnes déterminent elles-mêmes leur appartenance et l'organisation de leur communauté. Elles en ont dès aujourd'hui le droit, en vertu de la liberté d'association. La prétention au droit prévu à l'article premier des Pactes est une question distincte, et c'est la pratique accumulée, et non l'auto-désignation, qui la tranchera.
 
 ### C'est une DAO de plus. De tels projets ont déjà existé, et tous ont glissé vers la ploutocratie.
 

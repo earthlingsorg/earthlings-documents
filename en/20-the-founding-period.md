@@ -68,7 +68,7 @@ These documents are not adopted by a vote: they describe mechanisms, and mechani
 
 ### Documents for the outside world and reference documents
 
-The privacy policy, the terms of use, the biometric verification policy, the legal information - and also "Civic Voice", the legal basis, the objections and answers, "How a Subject of Law Arises", the frequently asked questions, "About Us", the working agenda, "Where We Are Now".
+The privacy policy, the terms of use, the biometric verification policy, the legal information - and also "Civic Voice", the legal basis, the objections and answers, "How a People Comes into Being", the frequently asked questions, "About Us", the working agenda, "Where We Are Now".
 
 Proposals to them are accepted and published with a reply, just as proposals to all the others are. But the first four have a feature of their own, and we name it plainly: they face not inward, towards the people, but outward, towards individuals, laws, and supervisory authorities, and part of their content is prescribed by personal data legislation. Such content cannot be changed by a vote - what can be changed is what is left to our discretion.
 

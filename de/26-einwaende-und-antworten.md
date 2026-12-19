@@ -50,6 +50,12 @@ Die hinzufügende Selbstbestimmung steht auf vier Eigenschaften des Baus. Zugeh�
 
 Der Mensch behält Staatsangehörigkeit, Steuern und Gerichtsstand - die Zugehörigkeit zu den Earthlings tritt lediglich hinzu.
 
+### Nach Artikel 1 der Pakte verfügt ein Volk frei über seine natürlichen Reichtümer. Welche Ressourcen beanspruchen Sie?
+
+Keine. Absatz 2 des gemeinsamen Artikels 1 der Pakte spricht von natürlichen Reichtümern und Mitteln, und diese liegen entweder auf dem Gebiet oder unter der Hoheitsgewalt von Staaten oder in Räumen außerhalb der Grenzen des Bereichs nationaler Hoheitsbefugnisse, deren Regime durch Verträge zwischen Staaten festgelegt ist (die Hohe See, das Gebiet des Meeresbodens). Die Erklärung gibt dem Volk der Earthlings weder ein Gebiet noch Hoheitsgewalt und schließt Ansprüche darauf aus (Artikel 7). Es hat nichts, worüber es verfügen könnte, und auf die Ressourcen der Staaten, in denen seine Teilnehmer leben, kann es keinen Anspruch erheben.
+
+Die Atmosphäre, den Weltozean, das Klima und die übrigen Bedingungen für das Bestehen des Lebens nennt die Erklärung einen gemeinsamen Wert aller heute lebenden Menschen und derer, die nach uns kommen, und sagt ausdrücklich, dass sie keinem Einzelnen gehören (Artikel 3). Ein Anspruch des Volkes, über sie zu verfügen, widerspräche diesem Artikel. Die Beschlüsse des Volkes betreffen allein die Earthlings (Artikel 5) und erstrecken sich nicht auf die Ressourcen der Staaten.
+
 ---
 
 # II. Der Bau des Volkes
@@ -65,6 +71,16 @@ Die erste wirkliche Folge der Kategorie wirkt schon jetzt: Sie bestimmt, wozu di
 Die zweite Folge betrifft die Quelle des Bestehens: Eine Vereinigung ist ein Geschöpf der Rechtsordnung und endet durch deren Akt (Auflösung, Verbot); ein Volk ist eine Tatsache, die sich aus keinem nationalen Rechtsakt herleitet und deshalb durch ihn auch nicht beendet wird. Für eine Gemeinschaft, deren Teilnehmer in Dutzenden Rechtsordnungen leben, ist das eine Architektur des Überlebens, und das Modell austauschbarer juristischer Personen als Träger ist ihre unmittelbare Folge.
 
 Dabei nutzen die Earthlings die Werkzeuge gemeinnütziger Organisationen ohne jeden Widerspruch: Das Volk ist der Träger des Auftrags, die juristischen Personen sind verfahrensmäßige Träger. So ist die Teilnahme von Völkern am internationalen Leben überall eingerichtet: Der Rat der Sami hält seinen Status beim Wirtschafts- und Sozialrat als nichtstaatliche Organisation, und niemand hält das Volk der Sami für eine nichtstaatliche Organisation. Die Benutzung einer Tür bestimmt nicht neu, wer durch sie geht.
+
+### Sie sind ein Volk, weil Sie Selbstbestimmung ausüben, und Sie haben dieses Recht, weil Sie ein Volk sind. Das ist ein Zirkelschluss.
+
+Ein Zirkel entstünde, wenn sich die Konstituierung auf das Recht der Völker stützte. Sie stützt sich nicht darauf.
+
+Den konstituierenden Akt nehmen Menschen vor, und seine Grundlage ist die Vereinigungsfreiheit, ein Recht jedes Menschen (Erklärung, Artikel 7 Absatz 1). Dieses Recht haben die Menschen schon, bevor es irgendein Volk gibt. Deshalb hängt die Rechtmäßigkeit der Konstituierung nicht davon ab, ob die entstandene Gemeinschaft als Volk anerkannt wird, und die Erklärung sagt das ausdrücklich (Artikel 7).
+
+Das Selbstbestimmungsrecht der Völker nach dem gemeinsamen Artikel 1 der Pakte kommt als zweiter Schritt und bezieht sich auf das Ergebnis: Nach der Formel der Erklärung konstituieren sich Menschen als ein Volk, indem sie sich frei zusammenschließen, und üben schon als Volk das Recht aus, das den Völkern zusteht (Artikel 7). Ob dieses Recht auf ein freiwillig konstituiertes nichtterritoriales Volk anwendbar ist, hat das Völkerrecht nicht entschieden, und wir räumen das ein (Rechtsgrundlage, „Die Rechtsposition in vier Sätzen“, vierter Satz).
+
+Das Wort „Selbstbestimmung“ in Artikel 2 der Erklärung („Form kollektiver Selbstbestimmung“) ist weiter gefasst: Menschen bestimmen selbst ihre Zugehörigkeit und den Aufbau ihrer Gemeinschaft. Dazu sind sie schon heute berechtigt, kraft der Vereinigungsfreiheit. Der Anspruch auf das Recht nach Artikel 1 der Pakte ist eine eigene Frage, und entscheiden wird sie die angesammelte Praxis und nicht die Selbstbezeichnung.
 
 ### Das ist die nächste DAO. Solche Vorhaben gab es schon, und alle sind in die Plutokratie abgeglitten.
 

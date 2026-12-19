@@ -50,6 +50,12 @@ La libre determinación aditiva se sostiene en cuatro propiedades de la construc
 
 La persona conserva su nacionalidad, sus impuestos y su fuero: la pertenencia a los Earthlings solo se añade.
 
+### Según el artículo 1 de los Pactos, un pueblo dispone libremente de sus riquezas naturales. ¿Qué recursos reivindican ustedes?
+
+Ninguno. El párrafo 2 del artículo 1 común de los Pactos habla de las riquezas y recursos naturales, y estos se encuentran o bien en el territorio o bajo la jurisdicción de Estados, o bien en espacios situados fuera de los límites de la jurisdicción nacional, cuyo régimen establecen tratados entre Estados (la alta mar, la Zona de los fondos marinos). La Declaración no da al pueblo Earthlings ni territorio ni jurisdicción y excluye toda pretensión sobre ellos (artículo 7). No tiene nada de lo que disponer, y no puede reivindicar los recursos de los Estados donde viven sus participantes.
+
+La Declaración llama a la atmósfera, los océanos, el clima y las demás condiciones de existencia de la vida valor común de todas las personas que hoy viven y de quienes vengan después de nosotros, y dice expresamente que no pertenecen a nadie en particular (artículo 3). Una pretensión del pueblo de disponer de ellos contradiría ese artículo. Las decisiones del pueblo se refieren solo a los earthlings (artículo 5) y no se extienden a los recursos de los Estados.
+
 ---
 
 # II. La organización del pueblo
@@ -65,6 +71,16 @@ La primera consecuencia real de la categoría actúa ya ahora: determina en qué
 La segunda consecuencia es la fuente de la existencia: una asociación es creación del ordenamiento jurídico y se extingue por un acto suyo (disolución, prohibición); un pueblo es un hecho, no derivado de ningún acto jurídico nacional y por ello no extinguible por él. Para una comunidad cuyos participantes viven en decenas de jurisdicciones, esto es arquitectura de supervivencia, y el modelo de personas jurídicas intercambiables como soportes es su consecuencia directa.
 
 Con todo, los Earthlings emplean los instrumentos de una ONG sin contradicción alguna: el pueblo es el titular del mandato; las personas jurídicas, titulares procedimentales. Así está organizada la participación de los pueblos en la vida internacional por todas partes: el Consejo Saami mantiene su estatuto ante el ECOSOC como organización no gubernamental, y nadie considera que el pueblo saami sea una organización no gubernamental. Usar una puerta no redefine a quien entra.
+
+### Ustedes son un pueblo porque ejercen la libre determinación, y tienen ese derecho porque son un pueblo. Es un razonamiento circular.
+
+Habría circularidad si la constitución se apoyara en el derecho de los pueblos. No se apoya en él.
+
+El acto constitutivo lo realizan las personas, y su fundamento es la libertad de asociación, un derecho de toda persona (Declaración, artículo 7, párrafo 1). Este derecho pertenece a las personas antes de que exista pueblo alguno. Por eso la licitud de la constitución no depende de que la comunidad surgida sea reconocida como pueblo, y la Declaración lo dice expresamente (artículo 7).
+
+El derecho de libre determinación de los pueblos del artículo 1 común de los Pactos llega en un segundo paso y se refiere al resultado: según la fórmula de la Declaración, al asociarse libremente, las personas se constituyen en pueblo, y ya como pueblo ejercen el derecho que corresponde a los pueblos (artículo 7). Si este derecho es aplicable a un pueblo no territorial constituido voluntariamente es algo que el derecho internacional no ha resuelto, y lo admitimos (Base jurídica, apartado «La posición jurídica en cuatro afirmaciones», cuarta afirmación).
+
+La expresión «libre determinación» del artículo 2 de la Declaración, que habla de una forma «de libre determinación colectiva», es más amplia: las personas determinan por sí mismas su pertenencia y la organización de su comunidad. Ya hoy tienen derecho a hacerlo, en virtud de la libertad de asociación. La pretensión de ser titular del derecho del artículo 1 de los Pactos es una cuestión aparte, y la resolverá la práctica acumulada, no el nombre que uno se da a sí mismo.
 
 ### Esto es una DAO más. Proyectos así ya ha habido, y todos derivaron en plutocracia.
 

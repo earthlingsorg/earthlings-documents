@@ -68,7 +68,7 @@ Ces documents ne sont pas adoptés par un vote: ils décrivent des mécanismes, 
 
 ### Les documents tournés vers l'extérieur et les documents de référence
 
-La politique de confidentialité, les conditions d'utilisation, la politique de vérification biométrique, les mentions légales, ainsi que « La voix citoyenne », la base juridique, les objections et réponses, « Comment naît un sujet de droit », les questions fréquentes, « Qui sommes-nous », l'agenda de travail, « Où nous en sommes ».
+La politique de confidentialité, les conditions d'utilisation, la politique de vérification biométrique, les mentions légales, ainsi que « La voix citoyenne », la base juridique, les objections et réponses, « Comment naît un peuple », les questions fréquentes, « Qui sommes-nous », l'agenda de travail, « Où nous en sommes ».
 
 Les propositions qui les visent sont reçues et publiées avec une réponse comme toutes les autres. Mais les quatre premiers ont une particularité, et nous la nommons franchement: ils s'adressent non pas à l'intérieur du peuple, mais à des personnes, à des lois et à des autorités de contrôle, et une partie de leur contenu est prescrite par la législation sur les données personnelles. Ce contenu-là ne peut pas être modifié par un vote; ce qui peut l'être, c'est ce qui est laissé à notre appréciation.
 

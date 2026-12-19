@@ -125,7 +125,7 @@ Not a state, not a micronation, not a network state, not a party, not an NGO and
 
 ### 2.5. The research part
 
-The corpus includes two texts that set no rules. ["How a Subject of Law Arises"](https://earth-lings.org/documents/en/en30-how-a-subject-of-law-arises.html) puts a question to international law itself: why, with well-developed doctrines on how collective subjects exist, it has done almost nothing on how they come into being voluntarily. ["The Common Home as an Operating System"](https://earth-lings.org/documents/en/en31-working-agenda.html) is one possible model of a world order, taken apart with all its weak points and closing with eight open tasks for joint work; the project is neither the author nor the bearer of the model, but an environment in which such models can be tested on a small scale.
+The corpus includes two texts that set no rules. ["How a People Comes into Being"](https://earth-lings.org/documents/en/en30-how-a-subject-of-law-arises.html) proposes a theory of how a people comes into being voluntarily: how a collective identity, a common will, and institutions grow out of the choices of individuals, and why none of these steps by itself makes a community a people in the sense of international law. ["The Common Home as an Operating System"](https://earth-lings.org/documents/en/en31-working-agenda.html) is one possible model of a world order, taken apart with all its weak points and closing with eight open tasks for joint work; the project is neither the author nor the bearer of the model, but an environment in which such models can be tested on a small scale.
 
 ---
 
@@ -423,7 +423,7 @@ All documents are at earth-lings.org/documents/en/ and at the same addresses in 
 | Thresholds, procedures, measures, measurement | [Earthlings Charter](https://earth-lings.org/documents/en/en05-charter.html), Articles 1-8 ter, 12 bis, 17-22 bis, 36-39 |
 | The founding period | [The Founding Period](https://earth-lings.org/documents/en/en20-the-founding-period.html) |
 | State of the infrastructure | [Where We Are Now](https://earth-lings.org/documents/en/en32-where-we-are-now.html) |
-| Legal position | [Legal Basis](https://earth-lings.org/documents/en/en04-legal-basis.html), [Objections and Answers](https://earth-lings.org/documents/en/en26-objections-and-answers.html), [How a Subject of Law Arises](https://earth-lings.org/documents/en/en30-how-a-subject-of-law-arises.html) |
+| Legal position | [Legal Basis](https://earth-lings.org/documents/en/en04-legal-basis.html), [Objections and Answers](https://earth-lings.org/documents/en/en26-objections-and-answers.html), [How a People Comes into Being](https://earth-lings.org/documents/en/en30-how-a-subject-of-law-arises.html) |
 | Civic Voice | [Civic Voice](https://earth-lings.org/documents/en/en02-civic-voice.html) and appendices [2a](https://earth-lings.org/documents/en/en02a-why-the-count-is-broken.html), [2b](https://earth-lings.org/documents/en/en02b-influence-without-powers.html), [2c](https://earth-lings.org/documents/en/en02c-why-the-instrument-needs-a-people.html) |
 | Data | [Earthlings Biometric Verification Policy](https://earth-lings.org/documents/en/en16-biometric-verification.html), [Privacy Policy of the Earthlings People](https://earth-lings.org/documents/en/en28-privacy-policy.html) |
 | Economy | [The Earthlings Treasury](https://earth-lings.org/documents/en/en09-treasury.html), [Earthlings Coin](https://earth-lings.org/documents/en/en10-earthlings-coin.html), [Earthlings Cells](https://earth-lings.org/documents/en/en08-cells.html) |
